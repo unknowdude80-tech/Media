@@ -1,0 +1,13 @@
+{
+ "post": "gta-vi-ventas",
+ "seccion": "tecnologia",
+ "estilo": "barda",
+ "slides": [
+  {"tipo": "portada", "tag": "VIDEOJUEGOS", "titulo": "GTA VI rompió *el cochinito*", "personaje": "picos:sorprendido"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "3,790", "texto": "**millones de dólares** vendió GTA VI en sus primeras **24 horas**, según Take-Two, la dueña de Rockstar.", "puntos": ["Salió el **19 de noviembre** pa' PS5 y Xbox Series X|S.", "Contando la preventa, que abrió el **25 de junio**: **32.5 millones** de copias."]},
+  {"tipo": "grafica", "tag": "LOS NÚMEROS", "titulo": "El primer día, *GTA V contra GTA VI*", "barras": [["GTA V (2013)", 800], ["GTA VI (2026)", 3790]], "unidad": "Millones de dólares vendidos el primer día. Lo de GTA V es aproximado.", "decimales": 0, "eje_cero": true, "nota": "Fuentes: Take-Two vía La Nación (20 nov 2026) y Wwwhat's new (22 nov 2026)."},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Antes de soltar *la lana*", "puntos": ["En México, la edición estándar digital de Xbox sale en **1,499 pesos** con IVA.", "Con el mínimo general de **315.04 pesos** diarios, son **más de 4 días y medio** de chamba.", "Pide **212 GB** de espacio en el PS5: chécale a tu consola.", "Todavía **no hay versión pa' PC** confirmada."]},
+  {"tipo": "personaje", "quien": "picos:riendose", "tag": "EL PICOS DICE", "texto": "Nombre, compare: Take-Two dice que es el estreno más grande de la historia del entretenimiento. Si lo van a comprar, que sea con lana que sí traen, no con la tarjeta, que enero viene con su cuesta."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ya lo jugaron o se esperan a que baje de precio? Échenle en los comentarios.", "fuentes": "Take-Two vía La Nación (20 nov 2026), Wwwhat's new y Gameit (22 nov 2026); Infobae y El Heraldo (18 nov 2026)."}
+ ]
+}

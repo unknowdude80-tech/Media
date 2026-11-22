@@ -1,0 +1,13 @@
+{
+ "post": "debate-becas-escuelas",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿Más becas o *escuelas chidas*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "La lana de la escuela *pa'l 2027*", "puntos": ["La SEP dice que educación tendrá **más de 1.3 billones** de pesos: **11%** más. El IMCO calcula **7.3%** ya quitando la inflación.", "Las **becas** pasan de **187 mil** a **190 mil millones** de pesos.", "El **FAM**, que paga mantenimiento e infraestructura de escuelas, sube **casi 2 mil millones**."]},
+  {"tipo": "lista", "tag": "LO QUE CRITICAN", "titulo": "¿Y los salones *apá*?", "puntos": ["Según el IMCO, de cada 10 pesos extra, **casi 8** se van a **nómina y gasto administrativo**.", "También según el IMCO, **La Escuela es Nuestra**, que les da lana a los papás pa' arreglar planteles, tendrá **14.5% menos** que en 2026.", "Y eso que los de San Lázaro le pasaron **3 mil millones** más, quitados al INE."]},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos de cada lado", "lado_a": "PRIMERO BECAS", "lado_b": "PRIMERO ESCUELAS", "a_favor": ["La beca llega directo a la familia y ayuda a que los morros no dejen la escuela.", "Sin lana pa'l camión y el lonche, de nada sirve un salón nuevo.", "El apoyo llega a la cuenta, sin intermediarios."], "en_contra": ["Hay planteles sin agua, sin baños dignos y sin clima.", "Un salón arreglado le sirve a varias generaciones; la beca se gasta en el mes.", "Sin maestros bien preparados, la beca no mejora lo que aprenden."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que la beca es lo que mantiene a los huercos en el salón; otros, que de qué sirve si el salón se está cayendo. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Que la lana extra se vaya primero a becas? Comenten SÍ o NO y díganme por qué.", "fuentes": "SEP vía Imagen Radio y Tinta Pública (21 nov 2026); IMCO (17 nov 2026); El Congresista."}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "post": "cop31-sin-acuerdo",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "MUNDO", "titulo": "La cumbre del clima *se fue sin acuerdo*", "icono": "thermometer-sun"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "44", "texto": "**horas de más** se alargó la COP31 en Antalya, Turquía: la cumbre del clima más larga de la ONU.", "puntos": ["Iba del **9 al 20 de noviembre** y se estiró hasta el fin de semana.", "Unos **200 países** tenían que aprobar el texto por consenso, y no se pudo."]},
+  {"tipo": "lista", "tag": "EL PLEITO", "titulo": "Todo se atoró *en el petróleo*", "puntos": ["El primer borrador pedía apurarle a dejar los **combustibles fósiles**; el del jueves ya ni los nombraba.", "Los países petroleros no querían mencionarlos, y **Rusia** les hizo segunda.", "La **Unión Europea**, **Panamá**, **Francia** e **Islas Marshall** reclamaron.", "El presidente de la cumbre, **Murat Kurum**, reconoció que no hubo acuerdo completo."]},
+  {"tipo": "cita", "texto": "Una acción climática que no haga ninguna referencia a los combustibles fósiles es inaceptable.", "autor": "Darragh O'Brien", "contexto": "Ministro de Irlanda, a nombre de la Unión Europea, en la COP31"},
+  {"tipo": "personaje", "quien": "picos:molesto", "tag": "EL PICOS DICE", "texto": "Doce días y casi dos más de tiempo extra, y nomás no se arreglaron. El texto quería subir la electricidad del 21% al 35% de la energía pa' 2035, pero sin decir de dónde. Y aquí la calor no se quita ni en noviembre."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Sirven de algo estas cumbres o nomás son pa' la foto? Échenle en los comentarios.", "fuentes": "Euronews y Vozpópuli (22 nov 2026); EFE vía Infobae (21 y 22 nov 2026). La cita es traducción."}
+ ]
+}

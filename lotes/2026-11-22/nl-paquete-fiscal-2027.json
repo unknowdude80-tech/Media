@@ -1,0 +1,13 @@
+{
+ "post": "nl-paquete-fiscal-2027",
+ "seccion": "economia",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "NUEVO LEÓN", "titulo": "¿Ora sí sale *el presupuesto*?", "personaje": "picos:esceptico"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "177,939", "texto": "**millones de pesos** pide el Palacio de Cantera pa'l 2027: **13.9%** más que lo de 2026.", "puntos": ["Lo entregó el **17 de noviembre** Ulises Carlín, encargado de la Tesorería, a nombre del gobernador **Samuel García**.", "Llegó al Congreso local **tres días antes** de que se venciera el plazo."]},
+  {"tipo": "grafica", "tag": "LA FERIA", "titulo": "Pa' dónde se va *la lana*", "barras": [["Educación", 61283], ["Seguridad y justicia", 23695], ["Salud", 11731], ["Poderes y autónomos", 11588]], "unidad": "Millones de pesos. \"Poderes y autónomos\" incluye lo de las elecciones de 2027.", "decimales": 0, "eje_cero": true, "nota": "Fuente: Paquete Fiscal 2027 de NL vía El Universal (17 nov 2026)."},
+  {"tipo": "lista", "tag": "LO QUE HAY, SIN CUENTOS", "titulo": "Lo que traen *en la bolsa*", "puntos": ["Piden permiso pa' un préstamo de **más de 9,690 millones** pa' terminar obras.", "Quieren acabar las **Líneas 4 y 6** del Metro y la del **Aeropuerto**.", "**Sin impuestos nuevos**; los impuestos verdes se quedan, con ajustes.", "El 2026 se jaló con **presupuesto reconducido**: el gobernador y el Congreso local no se arreglaron."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Ira nomás: todo el 2026 nos fuimos con el presupuesto del año pasado repetido porque los del Palacio de Cantera y los del Congreso local no se arreglaron. Si 'ora tampoco, el que pierde es el que sigue esperando su metro."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ora sí se ponen de acuerdo o nos vamos otro año con el presupuesto viejo? Échenle en los comentarios.", "fuentes": "El Universal, La Silla Rota y MVS Noticias (17 nov 2026); Publimetro (2 sep 2026)."}
+ ]
+}

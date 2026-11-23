@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 23 de noviembre",
+   "titulares": [
+    "El peso, su peor semana desde 2024",
+    "La IA tumbó la bolsa de Taiwán",
+    "El INE, con 12 áreas sin titular",
+    "Dinamarca saca los celulares del salón",
+    "Rayados contra el América en cuartos"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El peso anda bien agüitado: su peor semana desde 2024",
+   "texto": "Del **16** al **20 de noviembre** perdió **64.4 centavos**, o sea **3.47%**: su peor semana desde **agosto de 2024**, según Grupo Financiero BASE. En el mayoreo, el dólar cerró el viernes en **19.18**.",
+   "fuente": "Diario de Yucatán, El Mañana, Potosinoticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "TECNOLOGÍA",
+   "titular": "El miedo a la IA tumbó la bolsa de Taiwán",
+   "texto": "La semana pasada su índice cayó **17.5%**, lo peor en una semana desde **1990**, por dudas sobre el negocio de la IA. Este lunes **23** subió **2.16%** con medidas de emergencia, como prohibir ventas en corto.",
+   "fuente": "EFE (Infobae), Bolsamanía"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "EL PAÍS",
+   "titular": "El árbitro electoral anda con 12 áreas sin titular fijo",
+   "texto": "Desde que renunció Guadalupe Taddei, el **26 de octubre**, **12** áreas de la Junta General Ejecutiva del **INE** jalan con encargados de despacho. La presidenta provisional, Blanca Cruz García, aceptó que hay crisis. La elección es el **6 de junio de 2027**.",
+   "fuente": "Infobae, Diario de Yucatán"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MUNDO",
+   "titular": "Dinamarca corre los celulares de las escuelas",
+   "texto": "El ministro de Educación, **Magnus Heunicke**, anunció que desde el **próximo ciclo escolar** no habrá celulares ni otros aparatos con internet en las escuelas. Dicen que es pa' que los morros se concentren en clase.",
+   "fuente": "EFE (Infobae), dpa (Yahoo)"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MONTERREY",
+   "titular": "Ya quedó: Rayados contra el América en cuartos",
+   "texto": "La ida es en el **Estadio BBVA** el **25** o **26 de noviembre**, y la vuelta en el **Estadio Banorte** el **28** o **29**. En la fase regular quedaron **1-1**. Los horarios todavía no salen.",
+   "fuente": "Info7, El Diario de Chihuahua"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el peso tuvo su peor semana desde agosto de 2024 y en la ventanilla del banco el dólar ya se vende arriba de 19.50. Si traes compras o pagos en dólares, haz bien tus cuentas antes de soltar la lana. Y con diciembre encima, pónganse truchas con la tarjeta."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Yasta!",
+   "fuentes": "Diario de Yucatán, El Mañana, Potosinoticias, EFE (Infobae), Bolsamanía, Infobae, dpa (Yahoo), Info7, El Diario de Chihuahua"
+  }
+ ]
+}

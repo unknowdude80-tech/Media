@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ HONGO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 24 de noviembre",
+   "titulares": [
+    "Nvidia regresó a su jefe",
+    "México y China arman grupo de chamba",
+    "Mundial Femenil 2031, también en México",
+    "Rayados-América ya tiene hora",
+    "Ucrania pega en Libia"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "TECNOLOGÍA",
+   "titular": "Nvidia le regresó la silla a Jensen Huang",
+   "texto": "Este lunes **23** la junta lo regresó como presidente y director, casi dos semanas después de que renunció. **Colette Kress**, que estaba de interina, vuelve a las finanzas. La acción abrió arriba de **30%**.",
+   "fuente": "Al Jazeera, PBS, CNN"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "México y China arman un grupo pa' venderles más",
+   "texto": "**Marcelo Ebrard** y el ministro chino **Wang Wentao** lo acordaron el lunes **23** en Pekín. China nos vende más de **130 mil millones** de dólares al año y nosotros a ellos unos **10 mil millones**.",
+   "fuente": "Infobae, El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "EL PAÍS",
+   "titular": "Otro Mundial pa' México: el Femenil de 2031",
+   "texto": "La **FIFA** lo confirmó el lunes **23**: México lo arma con **Estados Unidos**, **Costa Rica** y **Jamaica**. Serán **48** selecciones y es la primera vez aquí. El **BBVA** está en la propuesta, pero las sedes no son oficiales.",
+   "fuente": "Expansión, Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MONTERREY",
+   "titular": "Rayados contra el América ya tiene día y hora",
+   "texto": "La ida es este miércoles **25** en el **Estadio BBVA** a las **21:10**. La vuelta, el sábado **28** en el **Estadio Banorte**, también a las **21:10** (hora del centro).",
+   "fuente": "Zócalo, Bolavip, Crónica"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Ucrania atacó dos barcos rusos frente a Libia",
+   "texto": "**Zelenski** dijo que usaron **siete** drones marinos contra la corbeta **Merkury** y el carguero **Angara**, cerca de **Bengasi**, y que la corbeta se hundió. El embajador ruso en Libia culpó a Ucrania.",
+   "fuente": "EFE (Público, BioBioChile)"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:sorprendido",
+   "tag": "EL PICOS DICE",
+   "texto": "¡Nombre, raza! Nvidia regresó a Jensen Huang casi dos semanas después de que renunció, y la acción abrió arriba de 30%. Así de rápido se mueve la lana de los grandotes. A ver si un día el recibo de la luz se mueve igual de rápido, pero pa' abajo."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "Al Jazeera, PBS, CNN, Infobae, El Financiero, Expansión, Zócalo, Bolavip, Crónica, EFE (Público, BioBioChile)"
+  }
+ ]
+}

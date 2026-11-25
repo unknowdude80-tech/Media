@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONDA, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Miércoles 25 de noviembre",
+   "titulares": [
+    "Los precios volvieron a apretar",
+    "Frío de hasta 6 grados en NL",
+    "Gemini se sube a las trocas",
+    "Puerto Rico se llevó Miss Universo",
+    "Sale el diario del papa Francisco"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "Los precios se pusieron más pesados",
+   "texto": "El **INEGI** reportó este martes **24** que la inflación anual llegó a **3.96%** en la primera quincena de noviembre; nomás en la quincena subió **0.54%**. Pegaron la luz, el jitomate, el tomate verde y el huevo. Y el peso ligó su **quinta** jornada seguida perdiendo contra el dólar.",
+   "fuente": "INEGI vía Quadratín y Nación321; El Financiero, Excélsior"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "MONTERREY",
+   "titular": "Saquen la chamarra: hasta 6 grados",
+   "texto": "Protección Civil de NL pronostica mínimas de hasta **6 grados** en Santa Catarina, San Pedro y el sur de Monterrey este miércoles **25** y jueves **26**, por el frente frío **8**. Hay **102** albergues listos pa' más de **12 mil** personas.",
+   "fuente": "Protección Civil NL vía MVS y Enfoque Monterrey"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "TECNOLOGÍA",
+   "titular": "La IA de Google se sube a las trocas de GM",
+   "texto": "General Motors anunció que **Gemini** llega en México a sus Chevrolet, Buick, GMC y Cadillac **2023** en adelante que traen Google integrado. Llega por actualización en la pantalla y pide conexión activa a **OnStar**.",
+   "fuente": "UnoTV, El Heraldo de Saltillo"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MUNDO",
+   "titular": "Puerto Rico se llevó Miss Universo",
+   "texto": "**Jennifer Barreto**, de **27** años, ganó la edición **75** este martes **24** en San Juan, y la coronó la mexicana **Fátima Bosch**. Es la primera mamá en ganarlo y la **sexta** corona pa' Puerto Rico.",
+   "fuente": "Yahoo, Gulf News, CNN"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Ya salió el diario del papa Francisco",
+   "texto": "Desde este martes **24** se vende en **94** países y **5** idiomas. Son apuntes que escribió entre **1992** y **2024**, y el libro lo preparó el cardenal **Víctor Manuel Fernández**.",
+   "fuente": "EFE, Prensa Latina, Vatican News"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:molesto",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: la inflación llegó a 3.96% y en la quincena pegaron la luz, el jitomate y el huevo. Y el peso, cinco días seguidos perdiendo. Cuiden la quincena, que diciembre viene con todo y a ver si ora sí los de traje le echan ojo al mandado."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "INEGI vía Quadratín y Nación321, El Financiero, Excélsior, Protección Civil NL vía MVS y Enfoque Monterrey, UnoTV, El Heraldo de Saltillo, Yahoo, Gulf News, CNN, EFE, Prensa Latina, Vatican News"
+  }
+ ]
+}

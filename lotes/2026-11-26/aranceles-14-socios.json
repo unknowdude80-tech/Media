@@ -1,0 +1,13 @@
+{
+ "post": "aranceles-14-socios",
+ "seccion": "economia",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "ARANCELES", "titulo": "México se salvó… *por ahora*", "personaje": "picos:esceptico"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Trump va contra *14 economías*", "puntos": ["El **25 de noviembre**, el representante comercial de EE.UU., **Jamieson Greer**, propuso aranceles nuevos a **14 economías**.", "En la lista: **China, la Unión Europea, Japón, Corea del Sur, India, Taiwán, Suiza y Vietnam**, entre otras.", "Lo hacen con la **Sección 301**, porque en febrero la Corte Suprema les tumbó los aranceles que pusieron con poderes de emergencia."]},
+  {"tipo": "grafica", "tag": "LOS NÚMEROS", "titulo": "Lo que *proponen* cobrar", "barras": [["China", 20], ["Unión Europea", 15], ["Japón", 15], ["Corea", 15], ["México", 0]], "unidad": "Arancel propuesto, en %. Todavía no está vigente. A México lo siguen revisando.", "decimales": 0, "eje_cero": true, "nota": "A China le podría llegar a 40% si fracasan las pláticas. Fuentes: EFE vía Emol, El Cronista y La Silla Rota (25 nov 2026)."},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Ni nos salvamos *del todo*", "puntos": ["No es definitivo: faltan audiencias y comentarios públicos. Greer calcula unos **dos meses**.", "A México lo siguen revisando y Washington **no descarta** aranceles puntuales más adelante.", "Ese mismo día el dólar llegó a **20.08 pesos** en ventanilla de Banamex; entre bancos cerró en **19.5948**, lo más débil desde mayo de 2025."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Ira nomás: nos salvamos, pero con la puerta entreabierta. Y mientras, el dólar ya anda en 20 en el banco, y eso lo pagas tú en todo lo que viene de fuera. A ver si los de Palacio Nacional amarran algo antes de que nos toque."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿México se la va a librar o nomás es cuestión de tiempo? Échenle en los comentarios.", "fuentes": "USTR vía EFE/Emol, El Cronista y La Silla Rota (25 nov 2026); Banamex vía Informador e Intolerancia Diario (25 nov 2026)."}
+ ]
+}

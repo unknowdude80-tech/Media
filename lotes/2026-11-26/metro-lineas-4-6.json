@@ -1,0 +1,13 @@
+{
+ "post": "metro-lineas-4-6",
+ "seccion": "politica",
+ "estilo": "barda",
+ "slides": [
+  {"tipo": "portada", "tag": "MONTERREY", "titulo": "El metro nuevo *ya da vueltas*", "icono": "train-front"},
+  {"tipo": "dato", "tag": "LOS NÚMEROS", "cifra": "35 km", "texto": "más de metro suman las **Líneas 4 y 6**, con **21 estaciones**.", "puntos": ["Se compraron **13 trenes** tipo monorriel; **6** ya están en Nuevo León pa' las pruebas.", "Ya quedó la última de las **1,300 trabes** de la Línea 6."]},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Arrancaron *las pruebas*", "puntos": ["El **24 de noviembre**, el gobierno de Nuevo León anunció que empezaron las **pruebas con trenes**.", "En la **Línea 4** ya se mueven sobre el viaducto; en la **Línea 6**, dos trenes corrieron al mismo tiempo en las vías A y B.", "Todavía **no hay fecha** pa' que se suba la raza."]},
+  {"tipo": "lista", "tag": "¿PA' DÓNDE VAN?", "titulo": "Por dónde *va a pasar*", "puntos": ["**Línea 4:** hacia el poniente de Monterrey.", "**Línea 6:** oriente y norte, rumbo a **Guadalupe, San Nicolás y Apodaca**.", "Va a conectar la red con el **Aeropuerto Internacional de Monterrey**."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Chido que ya rueden, compare, que en Constitución y en Leones nomás no se avanza. Pero con estas obras ya sabemos cómo es: mientras los del Palacio de Cantera no den fecha pa' subirse, no hay fiesta."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Se van a subir al metro nuevo o siguen fieles a la troca? Échenle en los comentarios.", "fuentes": "Gobierno de Nuevo León vía Excélsior, Imagen Radio y Zolo Noticias (24 nov 2026)."}
+ ]
+}

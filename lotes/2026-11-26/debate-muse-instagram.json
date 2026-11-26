@@ -1,0 +1,13 @@
+{
+ "post": "debate-muse-instagram",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿La IA en tus *mensajes*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Muse llegó *a tus DMs*", "puntos": ["Meta empezó a meter a **Muse**, su agente de IA, en los mensajes directos de Instagram (anuncio del **24 de noviembre**).", "Llega a **México**, EE.UU., Canadá, Japón y Singapur, en iOS y Android.", "Le pasas un post y te dice qué es, te pone al tiro de una plática, te busca ofertas o te arma un itinerario."]},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "La letra *chiquita*", "puntos": ["Meta dice que Muse **no comparte, publica ni envía** nada sin que tú lo apruebes, y que le puedes pedir que olvide algo.", "Desde el **16 de diciembre de 2025**, Meta usa lo que platicas con su IA pa' escogerte **anuncios** en Facebook, Instagram y Threads.", "En México **no hay forma de salirse** de eso. Meta dice que temas como salud, religión o política no se usan pa' anuncios."]},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos de cada lado", "lado_a": "QUE ENTRE", "lado_b": "NEL, FUERA", "a_favor": ["Te ahorra tiempo: resume pláticas, busca ofertas y ordena lo que guardas.", "No hace nada sin tu permiso y le puedes pedir que olvide.", "Tú decides si le escribes o no."], "en_contra": ["Lo que le platicas a la IA de Meta sirve pa' escogerte anuncios.", "En México no te puedes salir de ese uso de tus chats.", "Entre más le cuentas, más sabe de ti una empresa."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que es como traer un asistente gratis en el celular; otros, que nada es gratis y que el precio son tus datos. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Le darían chance a la IA de Meta en sus mensajes? Comenten SÍ o NO y díganme por qué.", "fuentes": "Meta vía Infobae y Ecommerce News (25 y 26 nov 2026); Forbes Argentina y Zona Movilidad (política de anuncios de Meta, 2025)."}
+ ]
+}

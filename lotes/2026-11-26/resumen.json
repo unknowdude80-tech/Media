@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Jueves 26 de noviembre",
+   "titulares": [
+    "El dólar ya pasó los 20",
+    "Trump va contra 14; México, fuera",
+    "Pegan a refinería saudí; sube el petróleo",
+    "Las acciones de la IA, de bajada",
+    "Rayados aguantó con 10 al América"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El dólar ya cuesta más de 20 pesos en el banco",
+   "texto": "El peso cerró este miércoles **25** en **19.59** por dólar, según Banxico: perdió **0.88%** y ya van **seis** días seguidos de bajada, su peor nivel desde mayo de **2025**. En ventanilla de Banamex el dólar ya se vendió en **20.08**.",
+   "fuente": "Banxico vía El Financiero; El Universal, El Informador"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "MUNDO",
+   "titular": "Trump trae aranceles pa' 14; México, fuera por ora",
+   "texto": "El gobierno de Trump propuso este miércoles **25** nuevos aranceles a **14** socios, entre ellos China, la Unión Europea y Japón; a China, hasta **20%** extra. **México** no quedó en la lista, pero sigue bajo revisión. Falta una consulta pública y la decisión podría llegar en **enero**.",
+   "fuente": "Bloomberg vía El Financiero; France 24 vía Acento"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MUNDO",
+   "titular": "Le tiraron a la refinería más grande de Arabia Saudita",
+   "texto": "Los hutíes de Yemen dicen que este miércoles **25** atacaron **Ras Tanura**, refinería de **550 mil** barriles diarios. Los saudíes dicen que tumbaron **4** drones y no reportaron daños. Con la noticia, el petróleo se fue pa'rriba.",
+   "fuente": "Reuters vía Al-Monitor; The National"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "Las acciones de la IA siguen de bajada",
+   "texto": "Este miércoles **25** el Nasdaq 100 llegó a estar **20%** abajo de su máximo, lo que en la bolsa llaman \"mercado bajista\", por dudas de que la IA deje la lana que prometía. **Nvidia** llegó a caer más de **8%** en el día.",
+   "fuente": "The Irish Times, ABC News"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MONTERREY",
+   "titular": "Rayados aguantó con 10 al América",
+   "texto": "En la ida de cuartos en el BBVA quedaron **0-0**. Expulsaron a **Ricardo Chávez** al minuto **10** y Rayados jugó más de **80** minutos con uno menos. La vuelta es el sábado **28** en la Ciudad de México y Rayados necesita ganar.",
+   "fuente": "Excélsior, Horacero"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:sorprendido",
+   "tag": "EL PICOS DICE",
+   "texto": "¡Nombre, raza! El dólar ya se vende arriba de 20 pesos en el banco y el peso lleva seis días seguidos de bajada. Si van a cambiar dólares pa' diciembre, chequen bien el precio antes de soltar la lana."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Fuga!",
+   "fuentes": "Banxico vía El Financiero, El Universal, El Informador, Bloomberg vía El Financiero, France 24 vía Acento, Reuters vía Al-Monitor, The National, The Irish Times, ABC News, Excélsior, Horacero"
+  }
+ ]
+}

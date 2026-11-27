@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Viernes 27 de noviembre",
+   "titulares": [
+    "El peso sigue de bajada",
+    "Colosio deja el Senado por Sonora",
+    "Monterrey alista refugios pa'l frío",
+    "Agentes de IA atacaron en Suiza",
+    "El ébola en Congo pasa los 12 mil"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El peso no levanta: otro día de bajada",
+   "texto": "El peso cerró este jueves **26** en **19.72** por dólar, según Banxico: perdió **0.65%** contra el cierre del miércoles. Si van a cambiar dólares, chequen bien el precio antes de soltar la lana.",
+   "fuente": "Banxico vía El Financiero; Heraldo Binario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "POLÍTICA",
+   "titular": "Colosio pidió licencia y se lanza por Sonora",
+   "texto": "**Luis Donaldo Colosio Riojas** dejó el Senado con licencia indefinida desde este jueves **26** y se registró como precandidato de **Movimiento Ciudadano** a la gubernatura de **Sonora** en **2027**. Su lugar lo toma su suplente, **Tabita Ortiz Hernández**.",
+   "fuente": "Expansión Política; Diario de Yucatán"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MONTERREY",
+   "titular": "Ya hay plan pa'l frío en Monterrey",
+   "texto": "Los del municipio de Monterrey activaron su programa de invierno **2026-2027**: el DIF abrirá refugios temporales cuando el termómetro baje a **un dígito**, y habrá recorridos de noche y vigilancia de puentes que se congelan.",
+   "fuente": "Info7; Político MX; Horacero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "En Suiza ya atacan con agentes de IA",
+   "texto": "La oficina de ciberseguridad de Suiza dijo este jueves **26** que hubo **5** ciberataques con agentes de IA en los últimos días; en **4** sí lograron meterse a los sistemas. **3** fueron contra servicios de luz, agua y telecomunicaciones. No dijeron quién está detrás.",
+   "fuente": "Reuters vía Yahoo Noticias; IUX24"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "El ébola en el Congo ya pasa los 12 mil casos",
+   "texto": "El Ministerio de Salud del Congo reporta **12,021** casos confirmados de ébola, y casi la mitad de esas personas murieron. Es el virus **Bundibugyo**, que no tiene vacuna ni tratamiento aprobado.",
+   "fuente": "AP vía Euronews; ABC News"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: el peso ya cerró en 19.72 y sigue sin levantar. Si traen dólares guardados pa' diciembre o van a comprar algo en dólares, hagan cuentas con calma y no le compren al primero que les ofrezca."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres, ahí nos vidrios!",
+   "fuentes": "Banxico vía El Financiero, Heraldo Binario, Expansión Política, Diario de Yucatán, Info7, Político MX, Horacero, Reuters vía Yahoo Noticias, IUX24, AP vía Euronews, ABC News"
+  }
+ ]
+}

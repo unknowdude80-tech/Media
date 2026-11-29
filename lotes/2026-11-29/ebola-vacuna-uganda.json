@@ -1,0 +1,56 @@
+{
+ "post": "ebola-vacuna-uganda",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "MUNDO",
+   "titulo": "Ébola: prueban vacuna *hasta en niños*",
+   "icono": "syringe"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE PASÓ",
+   "cifra": "224",
+   "texto": "voluntarios sanos, de **1 a 65 años**, van a probar en **Uganda** una vacuna experimental de ARNm contra el ébola **Bundibugyo**.",
+   "puntos": [
+    "Arrancó el **27 de noviembre**: la hace el Instituto de Investigación de Virus de Uganda con **Moderna**.",
+    "Es **fase I** y es la primera vez que esta vacuna se prueba en **niños**. Los siguen como un año."
+   ]
+  },
+  {
+   "tipo": "dato",
+   "tag": "EL BROTE EN EL CONGO",
+   "cifra": "12,021",
+   "texto": "**casos confirmados** de ébola en la República Democrática del Congo, con **5,904 muertes** (datos oficiales al 24-26 de noviembre).",
+   "puntos": [
+    "El brote se declaró el **15 de mayo** y ya pega en **8 de las 26 provincias**.",
+    "Fuentes: Ministerio de Salud de la RDC vía EFE/ABC Color y 3News (27-28 nov 2026)."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "tag": "LO QUE TIENES QUE WACHAR",
+   "titulo": "Por qué *importa*",
+   "puntos": [
+    "Pa' esta cepa **no hay vacuna aprobada**, a diferencia de la del ébola Zaire.",
+    "En el Congo ha muerto **casi la mitad** de los contagiados: letalidad de **49.1%**.",
+    "La OMS la mantiene como **emergencia de salud pública internacional**.",
+    "También se prueba otra vacuna, de la **Universidad de Oxford**."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Esto va en serio, raza. Allá llevan casi seis mil muertos y ni una vacuna aprobada pa' esta cepa. Ojalá la ciencia llegue a tiempo, porque cuando estos brotes pegan, los primeros en sufrir son los morros y los que menos tienen."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿El mundo le está echando suficientes ganas a este brote? Échenle en los comentarios.",
+   "fuentes": "EFE vía ABC Color (27 nov 2026); 3News (28 nov 2026); Ministerio de Salud de la RDC y CEPI."
+  }
+ ]
+}

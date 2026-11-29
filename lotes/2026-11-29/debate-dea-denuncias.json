@@ -1,0 +1,13 @@
+{
+ "post": "debate-dea-denuncias",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿Denunciar con *la DEA*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "La DEA abrió *su buzón*", "puntos": ["El jefe de la DEA, **Terry Cole**, publicó canales pa' recibir denuncias **anónimas** sobre el **Cártel de Sinaloa**: WhatsApp, Signal, Threema y correo.", "Pide info de integrantes, de quién les lava la lana y de **funcionarios** que presuntamente los ayudan.", "Dijo que hará lo mismo con el **CJNG**."]},
+  {"tipo": "cita", "tag": "LO QUE DIJO", "texto": "Hemos dejado muy claro en la relación con Estados Unidos que la relación es de coordinación y no de subordinación.", "autor": "Claudia Sheinbaum", "contexto": "27 de noviembre de 2026. El canciller Roberto Velasco le entregó la queja formal al embajador Ronald Johnson, que dijo que la iba a revisar."},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos de cada lado", "lado_a": "QUE SE VALGA", "lado_b": "NEL, ES INJERENCIA", "a_favor": ["Mucha raza no confía en denunciar aquí: otra puerta no le quita a nadie.", "Es anónimo y por apps cifradas.", "Pegarle al lavado de dinero ayuda a los dos países."], "en_contra": ["Pa' eso están la FGR y la SSPC; es meterse en casa ajena.", "México no abre buzones pa' investigar en EE.UU.", "Que EE.UU. ataque primero el consumo y la venta allá."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que si aquí no hay confianza, cualquier ayuda sirve; otros, que la casa se respeta y que cada quien barra su banqueta. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Está bien que la DEA reciba denuncias de mexicanos? Comenten SÍ o NO y díganme por qué.", "fuentes": "EFE vía Infobae (27 nov 2026); Diario de México (27 nov 2026); teleSUR (27 nov 2026)."}
+ ]
+}

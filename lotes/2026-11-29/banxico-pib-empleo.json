@@ -1,0 +1,70 @@
+{
+ "post": "banxico-pib-empleo",
+ "seccion": "economia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "LA FERIA",
+   "titulo": "Más economía, menos chamba",
+   "personaje": "picos:esceptico"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE PASÓ",
+   "cifra": "1.9%",
+   "texto": "es lo que ahora calcula **Banxico** que va a crecer la economía en **2026**. Antes decía **1.5%**.",
+   "puntos": [
+    "Lo soltó en su **Informe Trimestral** del **26 de noviembre**; el rango va de **1.7% a 2.1%**.",
+    "Pa' **2027** lo dejó igual: **2%**."
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "tag": "LA CHAMBA",
+   "titulo": "Cada informe, *menos empleos*",
+   "barras": [
+    [
+     "Informe de mayo",
+     460
+    ],
+    [
+     "Informe de agosto",
+     400
+    ],
+    [
+     "Informe de noviembre",
+     280
+    ]
+   ],
+   "unidad": "Tope del rango, en miles de empleos IMSS esperados en 2026.",
+   "decimales": 0,
+   "eje_cero": true,
+   "nota": "Rangos: 260-460, 220-400 y 180-280 mil. Fuente: Banxico vía El Financiero y SinEmbargo."
+  },
+  {
+   "tipo": "lista",
+   "tag": "LO QUE TIENES QUE WACHAR",
+   "titulo": "¿Y cómo va *el IMSS*?",
+   "puntos": [
+    "En octubre hubo récord: **23,088,353** puestos registrados.",
+    "Pero en octubre se crearon **161,077**, menos que los **217,491** de octubre de 2025.",
+    "Banxico dice que la inversión sigue **débil** por la incertidumbre con EE.UU. y el T-MEC.",
+    "Y pa' fin de año espera que la economía **se modere**."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:esceptico",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás: la economía sube y las chambas nuevas bajan. Los números de traje se ven bonitos, pero el que busca jale lo que necesita es que alguien le abra la puerta. Y pa' eso hace falta que haya inversión y menos trabas."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Ustedes ya sienten que hay más jale o está igual de gacho? Échenle en los comentarios.",
+   "fuentes": "Banxico, Informe Trimestral jul-sep 2026, vía Diario de Yucatán, Bloomberg Línea, SinEmbargo y El Financiero (26-27 nov 2026); IMSS vía Mundo Ejecutivo e IDC Online (nov 2026)."
+  }
+ ]
+}

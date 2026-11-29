@@ -1,0 +1,13 @@
+{
+ "post": "fgr-cateos-ine",
+ "seccion": "politica",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "CASO INE", "titulo": "La FGR ya anda *esculcando* el INE", "personaje": "picos:explicando"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "4", "texto": "**cateos** en la CDMX, con permiso de un juez federal: dos en la **Hipódromo Condesa**, uno en **Jardines del Pedregal** y uno en **Polanco**.", "puntos": ["Además, la FGR hizo una **inspección** en el INE y se llevó papeles físicos y digitales de contratos.", "Lo informó la fiscal general **Ernestina Godoy** (27 nov)."]},
+  {"tipo": "lista", "tag": "LO QUE HAY, SIN CUENTOS", "titulo": "Lo que traen *en la carpeta*", "puntos": ["**16 carpetas** de investigación sobre empresas que presuntamente salieron favorecidas en contratos.", "Una red de **más de 50 personas** físicas y morales, con exservidores públicos.", "Revisan contratos de **2014 a 2026**, en las gestiones de **Lorenzo Córdova** y **Guadalupe Taddei**, que renunció el **26 de octubre**.", "En uno de los inmuebles hallaron **urnas y mamparas** del INE y de los institutos electorales locales, copias de contratos y recibos."]},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Ojo: todavía *no hay culpables*", "puntos": ["Investigan **presuntos** delitos: dinero de procedencia ilícita, delitos fiscales y corrupción pa' sacar contratos electorales.", "También buscan posibles **aviadores**: gente que habría cobrado sin chambear.", "Hasta ahora **no hay detenidos** anunciados ni montos oficiales.", "Algunos medios hablan de 5 inmuebles; la FGR reportó **4**."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Si hubo moche con la lana de las elecciones, que caiga quien tenga que caer, del color que sea. Pero con pruebas y en un juzgado, no en la mañanera ni en las redes. Y que el INE siga parado y sin cuentos pa' 2027."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Esto termina con alguien tras las rejas o se queda en puro cateo? Échenle en los comentarios.", "fuentes": "FGR vía Proceso (27 nov 2026) y Expansión Política (28 nov 2026)."}
+ ]
+}

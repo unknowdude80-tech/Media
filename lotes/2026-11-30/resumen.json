@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 30 de noviembre",
+   "titulares": [
+    "El efectivo sigue en la gasolinera",
+    "Ventarrón y frío en Monterrey",
+    "Rayados ya tiene rival: Chivas",
+    "España se va pa' la derecha",
+    "Black Friday rompió récord en línea"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "Tranquilos: el efectivo no se va de la gasolinera",
+   "texto": "Hacienda y la Agencia de Transformación Digital aclararon que el **18 de diciembre** no se acaba el efectivo en **gasolineras** ni **casetas**. El cambio a pagos digitales va a ser poco a poco durante **2027**.",
+   "fuente": "SHCP vía El Mañana; Heraldo de México"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "MONTERREY",
+   "titular": "El frente frío 9 llegó con ventarrón",
+   "texto": "Protección Civil de Monterrey prendió la **alerta amarilla** por el **frente frío 9**, con rachas de **45 a 65 km/h** el domingo. Pa' estos días esperan mínimas de **7 a 10 grados**: saquen la chamarra.",
+   "fuente": "MVS Noticias; Reforma vía Las Notas"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "RAYADOS",
+   "titular": "Rayados sacó al América y va contra Chivas",
+   "texto": "Rayados le ganó **2-0** al América en la vuelta y pasó a semis con global de **2-0**. Su rival: **Chivas**, que goleó **4-1** al Pachuca (global **5-3**). La otra semi: **Cruz Azul** contra **Toluca**.",
+   "fuente": "El Financiero; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MUNDO",
+   "titular": "En España ganó el PP y Vox se infló",
+   "texto": "En las elecciones del domingo, el **PP** sacó **132** escaños y el **PSOE** **116**. **Vox** subió a **52**: juntos, PP y Vox suman **184**, arriba de los **176** que hacen mayoría.",
+   "fuente": "Hispanidad; La Región; ABC News"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "COMPRAS",
+   "titular": "El Black Friday gringo rompió récord en línea",
+   "texto": "En EE.UU. se gastaron **13,100 millones de dólares** en compras en línea el Black Friday, **11.1%** más que el año pasado, según Adobe. Pa' este Cyber Monday calculan **15,100 millones**.",
+   "fuente": "Adobe vía Reuters; The Boston Report"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:esceptico",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el efectivo en la gasolinera no se va el 18 de diciembre, el cambio a lo digital será poco a poco en 2027. A ver si ora sí avisan las fechas con tiempo, que no toda la raza trae tarjeta."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Soprex!",
+   "fuentes": "SHCP vía El Mañana, Heraldo de México, MVS Noticias, Reforma vía Las Notas, El Financiero, Infobae, Hispanidad, La Región, ABC News, Adobe vía Reuters, The Boston Report"
+  }
+ ]
+}

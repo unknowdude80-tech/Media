@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONDA, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 1 de diciembre",
+   "titulares": [
+    "Tembló de 6.8 en Chiapas",
+    "El peso cerró noviembre agüitado",
+    "Nuevo León armó su clúster de IA",
+    "Canadá detectó un ataque con IA",
+    "Duterte dice que no es culpable"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MÉXICO",
+   "titular": "Tembló de 6.8 en Chiapas",
+   "texto": "El lunes en la mañana hubo un sismo de **6.8** con epicentro cerca de **Arriaga**, Chiapas. Dejó daños en templos y en la carretera Arriaga–Tonalá, sin muertos reportados. El SSN contó **15 réplicas**; la más fuerte, de **4.0**.",
+   "fuente": "SSN vía El Financiero; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso cerró noviembre bien agüitado",
+   "texto": "El lunes el dólar cerró en **19.67** pesos, según Banxico, casi igual que el viernes. Pero en todo noviembre el peso perdió **4.62%**. Ira nomás cómo se puso de perro el billete verde.",
+   "fuente": "El Financiero; El Mañana; Heraldo Binario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "NUEVO LEÓN",
+   "titular": "Nuevo León armó su clúster de IA",
+   "texto": "El lunes se lanzó en San Pedro el **Clúster de Inteligencia Artificial de Nuevo León**, presidido por **Fausto Sosa**, de CEMEX. Junta a empresas como CEMEX e IBM con universidades pa' meterle IA a los negocios.",
+   "fuente": "El Horizonte; Enfoque Monterrey"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "Canadá detectó un ataque con IA",
+   "texto": "El gobierno de Canadá detectó **actividad no autorizada** en sus redes durante **varias semanas**, al parecer de atacantes con herramientas de IA. Algunas páginas y servicios públicos podrían apagarse un rato mientras ponen parches.",
+   "fuente": "Gobierno de Canadá; UPI"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Duterte se declaró no culpable",
+   "texto": "Arrancó en La Haya el juicio de la Corte Penal Internacional contra el expresidente de Filipinas **Rodrigo Duterte**, por **3 cargos** de crímenes de lesa humanidad ligados a su guerra contra las drogas. Él dijo: no culpable.",
+   "fuente": "AP vía PBS; The Korea Times"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el de 6.8 en Chiapas dejó templos y carreteras dañadas, pero no hay muertos reportados. Aquí en Monterrey casi no tiembla, pero no está de más saber por dónde salir de la casa y del jale. Pónganse trucha y crean nomás en lo que diga Protección Civil."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "SSN vía El Financiero, Infobae, El Mañana, Heraldo Binario, El Horizonte, Enfoque Monterrey, Gobierno de Canadá, UPI, AP vía PBS, The Korea Times"
+  }
+ ]
+}

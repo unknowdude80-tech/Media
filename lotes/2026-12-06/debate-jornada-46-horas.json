@@ -1,0 +1,14 @@
+{
+ "post": "debate-jornada-46-horas",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿Menos horas *desde enero*?", "personaje": "picos:pensativo"},
+  {"tipo": "grafica", "tag": "LO QUE PASÓ", "titulo": "Así baja *la jornada*", "barras": [["2026", 48], ["2027", 46], ["2028", 44], ["2029", 42], ["2030", 40]], "unidad": "Horas máximas de trabajo a la semana.", "decimales": 0, "eje_cero": true, "nota": "Arranca el 1 de enero de 2027, sin bajar sueldos ni prestaciones. Fuentes: Reto Diario (3 dic 2026); Xataka México (20 nov 2026)."},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Lo que cambia *en el jale*", "puntos": ["En 2027 se valen hasta **9 horas extra** a la semana, pagadas **al doble**, y son **voluntarias**.", "Sigue **un día de descanso** con sueldo por cada seis trabajados.", "Desde el **1 de enero**, el patrón tiene que llevar **registro electrónico** de tu entrada y salida.", "Multa por no llevarlo: de **250 a 5,000 UMA** (de **$29,327.50 a $586,550** con la UMA de 2026)."]},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos de cada lado", "lado_a": "QUE ARRANQUE", "lado_b": "QUE SE ESPEREN", "a_favor": ["Más descanso y menos accidentes por cansancio, dice la Secretaría del Trabajo.", "Es despacito: dos horas por año hasta 2030.", "Por ley, el sueldo no se puede bajar."], "en_contra": ["Al negocio chico le sube la nómina: algunos tendrán que contratar a alguien más.", "Sin incentivos ni más productividad, Coparmex dice que puede empujar a la informalidad.", "Faltan semanas y la STPS todavía no saca las reglas del registro."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que ya era hora de que la chamba deje vivir; otros, que al que tiene su changarrito con dos o tres chalanes le va a pegar duro. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Está bien que la jornada empiece a bajar en enero? Comenten SÍ o NO y díganme por qué.", "fuentes": "Reto Diario (3 dic 2026); El Contribuyente (1 dic 2026); Xataka México (20 nov 2026); Expansión."}
+ ]
+}

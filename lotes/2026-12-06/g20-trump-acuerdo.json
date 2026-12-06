@@ -1,0 +1,14 @@
+{
+ "post": "g20-trump-acuerdo",
+ "seccion": "politica",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "EL G20", "titulo": "¿Sale *el trato* con Trump?", "personaje": "picos:esceptico"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "La jefa ya hace *maleta*", "puntos": ["El **3 de diciembre**, en la mañanera, **Claudia Sheinbaum** dijo que ve posible un acuerdo comercial con EE.UU.", "La cumbre del **G20** es el **14 y 15 de diciembre** en el **Trump National Doral**, en Miami.", "Ella sale el **domingo 13**. La reunión con **Trump** todavía **no tiene hora**."]},
+  {"tipo": "cita", "texto": "Somos muy optimistas, pero no podríamos adelantar exactamente qué acuerdo sería este.", "autor": "Claudia Sheinbaum", "contexto": "Mañanera, 3 de diciembre de 2026"},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Lo que se juega *la feria*", "puntos": ["México quiere que bajen los aranceles a **autos, acero, aluminio y cobre**.", "EE.UU. pide **más inversión** y que México le **compre más**.", "**Marcelo Ebrard** ya se vio en Washington con **Jamieson Greer** y **Howard Lutnick**; regresó el **2 de diciembre**.", "El **T-MEC** sigue vivo, pero EE.UU. no lo renovó en la primera revisión: habrá **revisiones cada año**."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Optimistas andan todos, carnal, pero todavía no hay ni hora pa' la reunión. Mientras no lo firmen, la raza de la maquila sigue con el Jesús en la boca. Primero que se vea el papel."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Sale el trato en Miami o nos vuelven a dejar vestidos y alborotados? Échenle en los comentarios.", "fuentes": "Infobae (3 dic 2026, dos notas); El Horizonte (3 dic 2026)."}
+ ]
+}

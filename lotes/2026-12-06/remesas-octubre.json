@@ -1,0 +1,14 @@
+{
+ "post": "remesas-octubre",
+ "seccion": "economia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "Los paisanos mandaron *más lana*", "personaje": "picos:sorprendido"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "6,069", "texto": "**millones de dólares** en remesas llegaron a México en **octubre**, según **Banxico**. Son **6.3% más** que en octubre de 2025.", "puntos": ["Es lo más alto que ha llegado en un mes en **2026**.", "Y el **tercer mes más alto** de la historia, según BBVA Research."]},
+  {"tipo": "grafica", "tag": "LOS NÚMEROS", "titulo": "Los meses *más perros*", "barras": [["Junio 2024", 6226], ["Agosto 2024", 6110], ["Octubre 2026", 6069]], "unidad": "Millones de dólares en remesas en un solo mes.", "decimales": 0, "eje_cero": true, "nota": "Fuente: Banxico vía BBVA Research (1 dic 2026)."},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Menos envíos, *más gordos*", "puntos": ["Hubo **14.3 millones** de envíos: **0.3% menos** que hace un año.", "Pero cada envío promedió **426 dólares**: **6.6% más**.", "De enero a octubre van **53,255 millones de dólares**, **2.6% más** que en 2025.", "BBVA Research dice que el dólar se puso **7.0% más caro** frente al peso y eso animó a mandar."]},
+  {"tipo": "personaje", "quien": "picos:sorprendido", "tag": "EL PICOS DICE", "texto": "Qué bueno que les llegue la marmaja a las familias, raza. Pero la neta: esa lana la sudan los paisanos allá, porque aquí el jale no les alcanzó. Eso no es pa' presumirlo en la mañanera."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿A ustedes les llega lana de allá? ¿Pa' qué la usan? Échenle en los comentarios.", "fuentes": "Banxico vía Expansión (1 dic 2026) y BBVA Research (1 dic 2026)."}
+ ]
+}

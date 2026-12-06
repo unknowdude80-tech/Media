@@ -1,0 +1,13 @@
+{
+ "post": "youtube-musica-ia",
+ "seccion": "tecnologia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "IA Y MÚSICA", "titulo": "Rolas de IA, *sin cuota*", "personaje": "picos:riendose"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "YouTube le cerró *la llave*", "puntos": ["El **4 de diciembre**, YouTube anunció que las canciones hechas **completitas con IA** ya no entran al reparto de lana de las suscripciones de **YouTube Music** y **YouTube Premium**.", "No las bajan: siguen ahí y pueden ganar con **anuncios**, si cumplen con ser contenido **original y auténtico**.", "Y los artistas van a poder detectar videos que **imitan su voz** con IA sin permiso."]},
+  {"tipo": "lista", "tag": "NO ES NOMÁS YOUTUBE", "titulo": "Las otras apps *también*", "puntos": ["**Tidal** va a sacar de su catálogo las canciones hechas **completas por máquinas**, a partir del **9 de diciembre**.", "**Spotify** quiere **etiquetar** a los artistas creados con IA.", "La idea: que la lana se la lleven los que sí hacen la música."]},
+  {"tipo": "personaje", "quien": "picos:riendose", "tag": "EL PICOS DICE", "texto": "Ira nomás: había vatos subiendo cientos de rolas hechas con un botón y cobrando como si fueran Los Cadetes. Si la máquina hace la canción, que la máquina se compre su caguama."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿La música hecha con IA debería cobrar igual que la de un músico de verdad? Échenle en los comentarios.", "fuentes": "Que.es (6 dic 2026); KCH Comunicación con información de Variety (5 dic 2026)."}
+ ]
+}

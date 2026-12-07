@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ HONGO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 7 de diciembre",
+   "titulares": [
+    "Hoy anuncian el nuevo mínimo",
+    "Rayados se quedó en semis",
+    "Israel podría cambiar de gobierno",
+    "La IA encontró hoyos en internet",
+    "Gambia reeligió a Barrow"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "Hoy anuncian el nuevo mínimo",
+   "texto": "El domingo, en Cuautla, la presidenta **Claudia Sheinbaum** dijo que este **lunes 7** anuncian el aumento al salario mínimo pa' **2027**. No soltó la cifra. Pa' que wachen: el de 2026 quedó en **$315.04** diarios.",
+   "fuente": "El Financiero; Proceso"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "MONTERREY",
+   "titular": "Rayados se quedó en semis",
+   "texto": "Chale: **Chivas 1-1 Rayados** en el Akron y **1-1** en el global. Stefan Medina anotó al **17'** y Rayados jugó casi todo con **diez** por la roja a Fidel Ambriz. Chivas pasó por su **mejor lugar en la tabla** y va contra **Cruz Azul** en la final.",
+   "fuente": "Reto Diario; Claro Sports"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MUNDO",
+   "titular": "Israel podría cambiar de gobierno",
+   "texto": "El domingo, horas antes de que se le venciera el plazo, **Gadi Eisenkot** le dijo al presidente **Isaac Herzog** que ya armó gobierno. Ahora el Parlamento lo tiene que votar esta semana. Si pasa, sale **Benjamín Netanyahu**.",
+   "fuente": "AP vía CBS News; Al Jazeera"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "La IA encontró hoyos en internet",
+   "texto": "**OpenAI** y **Anthropic** dijeron que sus modelos de IA, en pruebas, hallaron debilidades en parte de la criptografía que protege internet. Dicen que **no es amenaza inmediata** y van a cambiar sus sistemas en el **primer semestre de 2027**.",
+   "fuente": "CyberScoop; Decrypt"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Gambia reeligió a Barrow",
+   "texto": "En Gambia, en África, **Adama Barrow** ganó su **tercer periodo** como presidente con cerca del **39%** de los votos. El segundo lugar, **Ousainou Darboe**, sacó alrededor de **34%**.",
+   "fuente": "Al Jazeera; AP vía Arab News"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: hoy sale la cifra del mínimo pa' 2027. Pónganse al tiro, que eso le pega a la quincena de mucha raza que chambea. A ver si ora sí alcanza pa' algo más que la carne asada del domingo."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "El Financiero, Proceso, Reto Diario, Claro Sports, AP vía CBS News, Al Jazeera, CyberScoop, Decrypt, AP vía Arab News"
+  }
+ ]
+}

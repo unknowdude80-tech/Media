@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 8 de diciembre",
+   "titulares": [
+    "El mínimo sube 10.5% en 2027",
+    "El peso anda bien agüitado",
+    "El presupuesto de NL, a comisión",
+    "Tidal saca las rolas de IA",
+    "La ONU se juntó por el agua"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El mínimo sube 10.5% en 2027",
+   "texto": "Ya salió, raza: el lunes, en la mañanera, la presidenta **Claudia Sheinbaum** anunció que el mínimo sube **10.5%** pa' **2027**: de **$315.04** a **$348.12** diarios. En la frontera norte sube **5%** y queda en **$462.91**.",
+   "fuente": "El Financiero; Excélsior; Milenio"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso anda bien agüitado",
+   "texto": "El lunes el dólar cerró en **19.8246** pesos, según **Banxico**: el peso quedó en su nivel más débil desde **abril de 2025**. Los del mercado andan al tiro de la **Fed**, que decide tasas este **miércoles 9**.",
+   "fuente": "Reto Diario; El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "NUEVO LEÓN",
+   "titular": "El presupuesto de NL, a comisión",
+   "texto": "Este **jueves 10**, a las **9:00**, la Comisión de Presupuesto del Congreso local discute su dictamen del **Presupuesto 2027**. El proyecto que mandó el gobierno estatal es de **$177,939 millones**. A ver si ora sí sale a tiempo.",
+   "fuente": "La Silla Rota; Noticias Nuevo León"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "Tidal saca las rolas de IA",
+   "texto": "Desde este **miércoles 9**, **Tidal** empieza a quitar y a rechazar las rolas hechas **completitas con IA**. Le va a tomar como **dos semanas**. Ira nomás: dice que el **96%** de esas canciones no tenía ni una escuchada.",
+   "fuente": "Moncloa.com; DiarioBitcoin"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "La ONU se juntó por el agua",
+   "texto": "Hoy arrancó en **Abu Dabi** la Conferencia de la ONU sobre el Agua, del **8 al 10 de diciembre**: apenas la **tercera desde 1977**. **António Guterres** dijo que el avance va demasiado lento: **2,100 millones** de personas no tienen agua potable segura.",
+   "fuente": "The National; Gulf News; Radio Nepal"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:esceptico",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el mínimo queda en $348.12 diarios pa' 2027. Pónganse truchas y chequen que en enero su recibo traiga lo que marca la ley. A ver si ora sí alcanza pa' la carne asada, que el peso anda agüitado."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Fuga!",
+   "fuentes": "El Financiero, Excélsior, Milenio, Reto Diario, La Silla Rota, Noticias Nuevo León, Moncloa.com, DiarioBitcoin, The National, Gulf News, Radio Nepal"
+  }
+ ]
+}

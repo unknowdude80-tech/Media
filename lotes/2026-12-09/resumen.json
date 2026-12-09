@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡KE PEX, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Miércoles 9 de diciembre",
+   "titulares": [
+    "Pasa la ley del IMSS-Bienestar",
+    "El peso sigue perdiendo terreno",
+    "El tomate, a $80 en Monterrey",
+    "La IA quiere hablar parejo",
+    "Lluvias inundan carpas en Gaza"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "PAÍS",
+   "titular": "Pasa la ley del IMSS-Bienestar",
+   "texto": "El martes, el **Senado** aprobó la nueva ley del **IMSS-Bienestar** con **76 votos** a favor y **36** en contra: servicios de salud, medicinas e insumos **sin costo** pa' la raza que no tiene seguro social. Ya se la mandaron a la presidenta pa' que la publique.",
+   "fuente": "Infobae; Maya Comunicación; La Razón"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso sigue perdiendo terreno",
+   "texto": "El martes el dólar cerró en **19.8794** pesos, según **Banxico**: el peso perdió **0.28%** (5.48 centavos). Los del mercado andan con cautela porque hoy, **miércoles 9**, la **Fed** decide tasas.",
+   "fuente": "Heraldo Binario; Potosinoticias; El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MONTERREY",
+   "titular": "El tomate, a $80 en Monterrey",
+   "texto": "Chale: el kilo de tomate ya llegó a **$80** en Monterrey. Le echan la culpa a las **heladas** en las zonas donde se cosecha y a que en diciembre sube la demanda pa' las posadas y las cenas. La salsa pa'l lonche ya salió de lujo.",
+   "fuente": "MVS Noticias; El Nacional"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "La IA quiere hablar parejo",
+   "texto": "**OpenAI**, **Microsoft**, **Nvidia** y **Notion** firmaron una carta abierta pa' que lo que le enseñas a un agente de IA (instrucciones, habilidades y documentos) te lo puedas llevar a otro sin empezar de cero. Se basan en **MCP**, **AGENTS.md** y **Agent Skills**.",
+   "fuente": "CIO; Techzine"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Lluvias inundan carpas en Gaza",
+   "texto": "Esta va en serio, raza: las lluvias y los vientos inundaron o dañaron **más de 100,000** carpas donde viven palestinos desplazados en **Gaza**. Más de **1,000** sitios quedaron declarados zona de desastre, y se esperaba más lluvia este **miércoles**.",
+   "fuente": "Infobae; Havana Times"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: la ley del IMSS-Bienestar ya pasó el Senado y nomás falta que la publiquen. Dice que la atención y las medicinas van sin costo pa' quien no tiene seguro. A ver si ora sí hay medicinas en el estante, que el papel aguanta todo."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Soprex!",
+   "fuentes": "Infobae, Maya Comunicación, La Razón, Heraldo Binario, Potosinoticias, El Financiero, MVS Noticias, El Nacional, CIO, Techzine, Havana Times"
+  }
+ ]
+}

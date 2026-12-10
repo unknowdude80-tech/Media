@@ -1,0 +1,14 @@
+{
+ "post": "spacex-restos-golfo",
+ "seccion": "mundo",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "EL GOLFO", "titulo": "¿Y quién levanta *la basura* del cohete?", "personaje": "picos:esceptico"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "456", "texto": "**lanzamientos al año** (y **912 aterrizajes**) quiere hacer **SpaceX** desde **Boca Chica, Texas**, según el proyecto que revisa la FAA de EU.", "puntos": ["La **Marina** avisa que hasta **50 estructuras** grandes de cohete al año pueden acabar hundidas, tiradas o hechas pedazos en el **Golfo de México** y alta mar."]},
+  {"tipo": "lista", "tag": "LO QUE PIDIÓ MÉXICO", "titulo": "Que pague *el que ensucia*", "puntos": ["**Siete dependencias** mandaron un documento de **16 páginas** a la **FAA** el lunes **7 de diciembre**.", "Que **SpaceX** pague la señalización, el salvamento y el retiro de restos **hundidos o a la deriva** en aguas mexicanas.", "Que ninguna lancha ni contratista privado entre a recoger restos **sin permiso** de las autoridades mexicanas.", "Un **grupo técnico** de los dos países pa' avisar **en tiempo real** de explosiones y cambios de trayectoria."]},
+  {"tipo": "mapa", "tag": "LO QUE ESTÁ EN JUEGO", "titulo": "El Golfo *no es basurero*", "estados": ["tam", "ver", "tab", "cam", "yuc"], "leyenda": "Estados con costa en el Golfo de México", "texto": "Preocupan la **pesca**, la **contaminación** y la **navegación**. Ojo: por ahora es una **petición**; nadie ha obligado a SpaceX a pagar."},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Ira nomás: el cohete despega allá y la cochinada cae acá. Si a ti te multan por tirar basura en la calle, ¿por qué la empresa del cohete no va a pagar lo suyo?"},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Quién debe pagar la limpieza del Golfo: SpaceX, EU o nosotros? Échenle en los comentarios.", "fuentes": "El Imparcial (9 dic 2026), con información de Milenio; Medios OBSON (9 dic 2026); San Diego Red (10 dic 2026)."}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "post": "exportaciones-record-octubre",
+ "seccion": "economia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "México le vendió *récord* a EU", "personaje": "picos:sorprendido"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "38%", "texto": "más que en octubre de 2025: México le vendió a **Estados Unidos** **67 mil millones de dólares** en un solo mes, el más alto de la historia, según la **Oficina del Censo** de EU.", "puntos": ["**17.3%** de todo lo que compró EU en octubre vino de México: somos su **primer proveedor**."]},
+  {"tipo": "grafica", "tag": "LOS NÚMEROS", "titulo": "Lo que va *y lo que viene*", "barras": [["México le vende a EU", 67.0], ["EU le vende a México", 36.6]], "unidad": "Miles de millones de dólares, octubre de 2026.", "decimales": 1, "eje_cero": true, "nota": "La diferencia: un déficit de EU con México de unos 30.4 mil millones. Fuente: Oficina del Censo de EU vía El Financiero e Infobae."},
+  {"tipo": "lista", "tag": "LO QUE TIENES QUE WACHAR", "titulo": "Lo que hay, *sin cuentos*", "puntos": ["De enero a octubre, México le vendió a EU **548.6 mil millones de dólares**: **22.6% más** que el año pasado.", "En esos diez meses, el déficit de EU con México suma **214.4 mil millones**.", "Y todo esto llega en plena **revisión del T-MEC**, con **Trump** pidiendo bajar ese déficit."]},
+  {"tipo": "personaje", "quien": "picos:explicando", "tag": "EL PICOS DICE", "texto": "Récord, sí, y qué bueno. Pero ira: que el país venda más no quiere decir que a ti te caiga más en la quincena. A ver si ora sí se nota en los sueldos de la maquila y no nomás en las gráficas."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ustedes ya sienten el jale de la exportación en su bolsillo? Échenle en los comentarios.", "fuentes": "El Financiero (8 y 9 dic 2026); Infobae (9 dic 2026); Revista Fortuna (8 dic 2026); Punto MX (8 dic 2026)."}
+ ]
+}

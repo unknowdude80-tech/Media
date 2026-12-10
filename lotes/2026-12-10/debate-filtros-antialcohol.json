@@ -1,0 +1,64 @@
+{
+ "post": "debate-filtros-antialcohol",
+ "seccion": "debate",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "DEBATE",
+   "titulo": "Filtros antialcohol: ¿mano dura o *ya se pasaron*?",
+   "personaje": "picos:pensativo"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE PASÓ",
+   "cifra": "$70,386",
+   "texto": "es lo más que te pueden cobrar en **San Pedro** por manejar tomado en estos operativos de diciembre.",
+   "puntos": [
+    "En **San Nicolás**, la multa va de **$7,200 a $38,000**, según qué tan tomado vayas.",
+    "En **Monterrey**, con ebriedad incompleta: **$23,462**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "tag": "LO QUE TIENES QUE WACHAR",
+   "titulo": "Así andan *los filtros*",
+   "puntos": [
+    "En **Guadalupe** hay filtros **diario** desde el **3 de diciembre**, de **10 pm a 6 am**.",
+    "En **Monterrey**, además de la multa, la troca se va al **corralón** y te suspenden la licencia **3 meses**.",
+    "Con ebriedad completa, en Monterrey: **12 horas** de arresto.",
+    "Los operativos de la zona metro siguen hasta el **7 de enero**."
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tag": "DEBATE",
+   "titulo": "Los mejores argumentos *de cada lado*",
+   "lado_a": "MANO DURA",
+   "lado_b": "YA SE PASARON",
+   "a_favor": [
+    "Una multa que duele hace que más de uno pida raite o taxi.",
+    "En diciembre hay más posadas y más gente tomando y manejando.",
+    "Cuidan al que no tomó y nomás va pasando."
+   ],
+   "en_contra": [
+    "Una multa de miles de pesos le pega más al que gana poquito.",
+    "Cada municipio cobra distinto: cruzas la avenida y cambia la multa.",
+    "Sin buen transporte de noche, muchos no tienen cómo regresar."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Se armó, raza. Unos dicen que sin multas fuertes nadie entiende; otros, que una cosa es cuidar la calle y otra sacarle la lana a la raza. Yo nomás pongo la mesa: ustedes deciden."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "VOTEN EN COMENTARIOS",
+   "titulo": "¿Ustedes de qué *lado* están?",
+   "texto": "¿Están bien las multas así de altas pa' el que maneja tomado? Comenten SÍ o NO y díganme por qué.",
+   "fuentes": "MVS Noticias (10 dic 2026); Consulta Monterrey (9 dic 2026)."
+  }
+ ]
+}

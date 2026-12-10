@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Jueves 10 de diciembre",
+   "titulares": [
+    "La Fed le sube a las tasas",
+    "Inflación de 3.88% en noviembre",
+    "Seguros médicos regresan a San Lázaro",
+    "NL: proponen presupuesto sin deuda",
+    "Llega el agente de IA de Google"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "La Fed le sube a las tasas",
+   "texto": "El miércoles la **Reserva Federal** de EU subió su tasa **un cuarto de punto**, al rango de **4% a 4.25%**, con votación de **12 a 0**. Dicen que la inflación sigue alta, y los de la Fed ya ven **más subidas en 2027**.",
+   "fuente": "Yahoo Finanzas; La Opinión"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "Inflación de 3.88% en noviembre",
+   "texto": "El **INEGI** dice que la inflación anual llegó a **3.88%** en noviembre. Lo que más se trepó: el **tomate verde (58.66%)** y el **jitomate (41.39%)**, y la **luz (20.74%)** porque se acabó el subsidio de verano en **11 ciudades**.",
+   "fuente": "Semanario ZETA; Periódico Correo; La Razón"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "PAÍS",
+   "titular": "Seguros médicos regresan a San Lázaro",
+   "texto": "El miércoles los del **Senado** aprobaron en lo general la reforma a los **seguros de gastos médicos**, la que busca más derechos pa' los asegurados y cobros más claros. Pero le metieron **cambios** al texto que mandaron los diputados, así que **regresa a San Lázaro**.",
+   "fuente": "Expansión Política; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "NUEVO LEÓN",
+   "titular": "NL: proponen presupuesto sin deuda",
+   "texto": "La **Comisión de Presupuesto** del Congreso local circuló su dictamen del **Presupuesto 2027**: **176 mil 994 millones** de pesos, **sin** la deuda de **9 mil 690 millones** que pidió el estado, y los municipios pasan del **20% al 23%**. La discusión arranca **hoy jueves**.",
+   "fuente": "MVS Noticias; Enfoque Monterrey"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "Llega el agente de Google",
+   "texto": "Desde el miércoles **Google** empezó a soltar en todo el mundo, por fases, su **agente de Gemini** pa'l jale: hace tareas de varios pasos en **Gmail**, **Docs** y **Chat**. Las empresas pueden activarle modelos de **Anthropic** y luego vienen los de **OpenAI**.",
+   "fuente": "Infobae; Unite.AI"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: la Fed de EU le subió a sus tasas y ya avisa que viene más pa' 2027. Pos se me hace que aquí se va a sentir en el dólar y en los créditos: pónganse truchas antes de endeudarse."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "Yahoo Finanzas, La Opinión, Semanario ZETA, Periódico Correo, La Razón, Expansión Política, Infobae, MVS Noticias, Enfoque Monterrey, Unite.AI"
+  }
+ ]
+}

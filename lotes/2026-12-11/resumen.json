@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONDA, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Viernes 11 de diciembre",
+   "titulares": [
+    "El dólar ya brincó los 20",
+    "Seguros médicos: ya pasó la reforma",
+    "NL: presupuesto sin deuda en comisión",
+    "TIME escoge a un jefe de IA",
+    "El Nobel, pa' Navi Pillay"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El dólar ya brincó los 20",
+   "texto": "El jueves el peso se agüitó machín: el dólar cerró en **$20.0148**, **1.22% más caro** que el miércoles (**$19.7740**). Le pegó la jalada de **tasas en EU**. Ponte trucha si vas a comprar algo en dólares.",
+   "fuente": "El Mañana; Heraldo Binario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "PAÍS",
+   "titular": "Seguros médicos: ya pasó la reforma",
+   "texto": "Los de **San Lázaro** aceptaron los cambios del Senado (**318 a 105** en lo general) y la mandaron al **Ejecutivo** pa' publicarse. En urgencias te deben atender en **cualquier hospital**, y podrás cambiarte de aseguradora **sin perder antigüedad**.",
+   "fuente": "Forbes México; Tribuna"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "NUEVO LEÓN",
+   "titular": "NL: presupuesto sin deuda en comisión",
+   "texto": "La **Comisión de Presupuesto** del Congreso local aprobó el Paquete Fiscal 2027: **176 mil 994 millones**, **sin la deuda** de largo plazo que pidió el estado, y los municipios pasan del **20% al 23%**. Falta que lo vote **el Pleno**.",
+   "fuente": "La Silla Rota; Quadratín NL; MVS Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "TIME escoge a un jefe de IA",
+   "texto": "La revista **TIME** nombró **Persona del Año 2026** a **Dario Amodei**, cofundador y director de **Anthropic**, la empresa de **Claude**. Lo escogieron por su papel en la carrera de la IA y por sus avisos sobre sus **riesgos**.",
+   "fuente": "El Imparcial; TIME vía PR Newswire"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Nobel de la Paz pa' Navi Pillay",
+   "texto": "La jurista sudafricana **Navi Pillay**, que fue alta comisionada de la **ONU** pa' los Derechos Humanos (**2008-2014**), recibió el jueves en **Oslo** el **Nobel de la Paz 2026** por su lucha por el **derecho internacional**.",
+   "fuente": "France 24; Sopitas"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:sorprendido",
+   "tag": "EL PICOS DICE",
+   "texto": "¡Nombre, raza! El dólar ya anda arriba de los 20 y en plena temporada de regalos. Si tienes algo en dólares o una compra en línea pendiente, échale cálculo antes de picarle a pagar."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Soprex!",
+   "fuentes": "El Mañana, Heraldo Binario, Forbes México, Tribuna, La Silla Rota, Quadratín NL, MVS Noticias, El Imparcial, TIME vía PR Newswire, France 24, Sopitas"
+  }
+ ]
+}

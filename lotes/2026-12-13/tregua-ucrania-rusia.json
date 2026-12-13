@@ -1,0 +1,13 @@
+{
+ "post": "tregua-ucrania-rusia",
+ "seccion": "mundo",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "UCRANIA Y RUSIA", "titulo": "Una tregua *pa' las fiestas*", "personaje": "picos:pensativo"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "3,404", "texto": "**prisioneros** van a intercambiar Rusia y Ucrania, **1,702 de cada lado**, según anunció **Donald Trump** el **11 de diciembre**.", "puntos": ["El asesor del Kremlin **Yuri Ushakov** dijo que sería, **tentativamente**, el **15 y 16 de diciembre**."]},
+  {"tipo": "lista", "tag": "LAS FECHAS", "titulo": "Cuándo se *calman las armas*", "puntos": ["Primera pausa: del **31 de diciembre al 2 de enero**, por el Año Nuevo.", "Segunda: del **6 al 8 de enero**, por la **Navidad ortodoxa** (el 7).", "Cada una arranca **un minuto después de la medianoche**.", "Trump pidió también el **24, 25 y 26 de diciembre**; los dos lados lo están considerando."]},
+  {"tipo": "lista", "tag": "QUIÉN DICE QUÉ", "titulo": "Cada quien *cuenta la suya*", "puntos": ["**Trump:** habló de **\"una conversación muy productiva\"** con **Vladímir Putin** (traducción).", "**El Kremlin:** dice que **Putin propuso** las treguas y que Trump lo apoyó de inmediato.", "**Volodímir Zelensky:** Ucrania **apoya** el alto al fuego, pero todavía **faltan detalles**.", "Horas antes, un **coche bomba** en el centro de **Kiev** mató al menos a **4 personas**, entre ellas un general ucraniano."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Unos días de tregua no son la paz, raza. Pero pa' las familias que esperan a los suyos ya es algo. Ojalá no se quede en puro anuncio."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Creen que esta tregua sea el primer paso pa' acabar la guerra o nomás un respiro? Échenle en los comentarios.", "fuentes": "CBS News (11 dic 2026); Al Jazeera con AP (12 dic 2026); UPI (12 dic 2026)."}
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "post": "meta-whatsapp-ia",
+ "seccion": "tecnologia",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "WHATSAPP", "titulo": "¿WhatsApp nomás pa' *la IA de Meta*?", "personaje": "picos:explicando"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "En el Reino Unido *le echaron el ojo*", "puntos": ["El **9 de diciembre**, la autoridad de competencia del Reino Unido (**CMA**) abrió una **investigación** contra **Meta**.", "Revisa si abusa de su **posición dominante** al **bloquear a otros asistentes de IA** en WhatsApp.", "Según la CMA, empezó cuando Meta lanzó su propio agente, **Muse**, el **23 de noviembre**.", "A algunos asistentes de la competencia les **quitaron el acceso** que ya tenían."]},
+  {"tipo": "lista", "tag": "LO QUE SIGUE", "titulo": "Lo que tienes *que wachar*", "puntos": ["La CMA le avisó a Meta que piensa imponer **medidas provisionales**: que deje operar a las IA rivales mientras dura la investigación.", "La **Comisión Europea** ya le puso medidas de ese tipo.", "Ojo: todavía **no hay conclusión**. La CMA dice que no se debe dar por hecho que Meta violó la ley."]},
+  {"tipo": "personaje", "quien": "picos:explicando", "tag": "EL PICOS DICE", "texto": "Ira, compare: si la app donde está toda tu familia nomás deja entrar a la IA del dueño, tú ya no escoges nada. Por ahora el pleito es allá en el Reino Unido y en Europa, pero WhatsApp es el mismo pa' todos."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ustedes dejarían que una app escoja la IA por ustedes? Échenle en los comentarios.", "fuentes": "UPI vía Yahoo News (9 dic 2026); Unite.AI (9 dic 2026)."}
+ ]
+}

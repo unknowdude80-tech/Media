@@ -1,0 +1,13 @@
+{
+ "post": "asf-cuentas-samuel",
+ "seccion": "politica",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "LA AUDITORÍA", "titulo": "¿Le congelan *las cuentas* a Samuel?", "personaje": "picos:esceptico"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "La ASF le *tocó la puerta* a la UIF", "puntos": ["La **Auditoría Superior de la Federación (ASF)** le pidió a la **UIF** meter a su **Lista de Personas Bloqueadas** a **dos gobernadores**: uno en funciones y otro con licencia.", "El comunicado no dio nombres; medios como **La Jornada** y **El País** dicen que son **Samuel García** (NL) y **Rubén Rocha Moya** (Sinaloa, con licencia).", "La petición también incluye **despachos, empresas** y un **extitular de Salud** de otro estado."]},
+  {"tipo": "dato", "tag": "EL ANTECEDENTE", "cifra": "7,200", "texto": "**millones de pesos (y más)** es la **presunta** triangulación de dinero del gobierno de NL que la ASF denunció ante la **FGR** el **16 de octubre**.", "puntos": ["Ojo: es una **denuncia**, no una sentencia. Nadie ha sido declarado culpable."]},
+  {"tipo": "lista", "tag": "LO QUE DICE CADA QUIEN", "titulo": "Cada quien *jala pa' su lado*", "puntos": ["**Hacienda:** Rocha Moya está en la lista **desde mayo de 2026**; lo de NL **sigue en análisis**. Es una medida **preventiva** que **no determina responsabilidades**.", "**Samuel García:** sus cuentas **no están congeladas**, ya atendió las observaciones de la ASF y liga esto con la **temporada electoral**.", "**Segob:** respeta la autonomía de la ASF y dice que el gobierno **\"no ha intervenido en los procesos electorales ni lo hará\"**."]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Ira, raza: si hay pruebas, que se vean en tribunales, sea del color que sea. Y si es pura grilla de precampaña, también que se sepa. La lana es de la raza que paga impuestos, no de los de traje."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ustedes creen que esto acabe en algo o es pura grilla de temporada? Échenle en los comentarios.", "fuentes": "Infobae (12 dic 2026); Contramuro (12 dic 2026); La Razón (12-13 dic 2026); La Jornada (12 dic 2026)."}
+ ]
+}

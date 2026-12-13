@@ -1,0 +1,14 @@
+{
+ "post": "debate-pirotecnia-mty",
+ "seccion": "debate",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "Cohetes: ¿prohibir o *regular*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "En Monterrey, *ni un cohete*", "puntos": ["El **11 de diciembre**, el alcalde **Adrián de la Garza** recordó que la **venta y el uso** de pirotecnia están **prohibidos** en Monterrey.", "Habrá **operativos especiales** pa' decomisar, y las sanciones administrativas pueden incluir **arresto**.", "El operativo navideño suma **500 elementos** más: policías, guardias auxiliares, cadetes y Protección Civil.", "Aun así, medios locales reportan venta en el **Centro** y en **redes sociales**."]},
+  {"tipo": "cita", "texto": "Está prohibido, se les va a decomisar, va a haber operativos especiales para estar vigilando que no haya esta venta.", "autor": "Adrián de la Garza", "contexto": "Alcalde de Monterrey, 11 de diciembre de 2026"},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos *de cada lado*", "lado_a": "PROHIBIR TODO", "lado_b": "MEJOR REGULAR", "a_favor": ["Los cohetes queman manos y ojos, sobre todo de los huercos.", "Asustan a las mascotas y ensucian el aire.", "Guardar pólvora en casa es un riesgo pa' toda la cuadra."], "en_contra": ["Prohibir no lo quita: se sigue vendiendo en el Centro y en redes, sin control.", "Con permisos y puntos de venta seguros se vigila mejor.", "Es tradición de muchas familias en diciembre."]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que sin prohibición no hay quien pare los accidentes; otros, que prohibir nomás lo manda a lo oscurito. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Prohibición total de cohetes en Monterrey? Comenten SÍ o NO y díganme por qué.", "fuentes": "MVS Noticias (11 dic 2026); Info7 (11 dic 2026); Quadratín NL (11 dic 2026); El Norte y ABC Noticias (8 dic 2026)."}
+ ]
+}

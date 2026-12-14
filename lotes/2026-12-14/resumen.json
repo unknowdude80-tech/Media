@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 14 de diciembre",
+   "titulares": [
+    "La presi ya anda en el G20",
+    "El peso, cuatro semanas agüitado",
+    "Se cayeron WhatsApp, Insta y Face",
+    "Media tonelada de cohetes, asegurada",
+    "El Papa estrena siete cardenales"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "PAÍS",
+   "titular": "La presi ya anda en el G20",
+   "texto": "**Claudia Sheinbaum** llegó el domingo a **Miami** pa' la cumbre del **G20**, que es el **14 y 15 de diciembre** en el **Trump National Doral**. El canciller **Roberto Velasco** dijo que **\"no está prevista por ahora una reunión\"** con Trump.",
+   "fuente": "Proceso; Infobae vía KCH FM"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso, cuatro semanas agüitado",
+   "texto": "El peso cerró el viernes en **$19.86** por dólar y ya lleva **cuatro semanas a la baja**: **7.12%** en ese tramo, según **Banco Base**. Y el **jueves 17** decide **Banxico**, con la tasa en **6.25%**. Ponte trucha si traes pagos en dólares.",
+   "fuente": "El Mañana; Proyecto Puente con EFE; Maya Comunicación"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "REDES",
+   "titular": "Se cayeron WhatsApp, Insta y Face",
+   "texto": "El domingo, como a las **10 de la noche** (hora del centro), **WhatsApp, Instagram, Facebook y Messenger** fallaron en México y otros países, según reportes en **Downdetector**. Hasta esas notas, **Meta** no había explicado la causa.",
+   "fuente": "Proyecto Puente; Luz Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MONTERREY",
+   "titular": "Media tonelada de cohetes, asegurada",
+   "texto": "El sábado **12**, en la zona de **Colegio Civil**, en el Centro, Protección Civil, la policía municipal y Comercio aseguraron **500 kilos de pirotecnia** tras una **denuncia anónima**. Se va a **destruir**, y el municipio va a reforzar los operativos.",
+   "fuente": "MVS Noticias; El Universal"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "El Papa estrena siete cardenales",
+   "texto": "El **Papa León XIV** anunció el domingo sus primeros **siete cardenales** nuevos, entre ellos los arzobispos de **Nueva York** y **París**. Los va a crear el **22 de febrero**; ninguno es latinoamericano.",
+   "fuente": "AP vía PBS; CP24"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: la presi ya anda en el G20 y con Trump todavía no hay cita. A ver si ora sí de esas pláticas sale algo bueno pa' la raza que chambea. Y tú ponte trucha con el dólar esta semana, que el jueves habla Banxico."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "Proceso, Infobae vía KCH FM, El Mañana, Proyecto Puente con EFE, Maya Comunicación, Luz Noticias, MVS Noticias, El Universal, AP vía PBS, CP24"
+  }
+ ]
+}

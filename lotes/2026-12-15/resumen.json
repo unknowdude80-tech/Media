@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ HONGO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 15 de diciembre",
+   "titulares": [
+    "La presi y Trump, nomás saludo",
+    "El peso respiró tantito",
+    "Xi, contra el proteccionismo",
+    "Llegó el frío a Monterrey",
+    "79 quejas por mexicanos reclutados"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "PAÍS",
+   "titular": "La presi y Trump, nomás saludo",
+   "texto": "En el **G20** de **Doral**, **Claudia Sheinbaum** y **Donald Trump** nomás se saludaron: **no hubo reunión bilateral**. El acuerdo de aranceles **todavía no se firma** y las pláticas siguen **la próxima semana**.",
+   "fuente": "EFE vía Infobae; El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso respiró tantito",
+   "texto": "El lunes el peso cerró en **$19.8111** por dólar, una ganancia de **0.25%**. En ventanilla de banco el dólar andaba como en **$20.01**. Y el **jueves 17** decide **Banxico**, con la tasa en **6.25%**.",
+   "fuente": "El Financiero; Mexican Times"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MUNDO",
+   "titular": "Xi, contra el proteccionismo",
+   "texto": "En el G20, **Xi Jinping** dijo que **\"el proteccionismo no puede proteger ni fomentar nuevas industrias o nuevos empleos\"**, luego de que Trump defendiera sus aranceles. Los dos tienen reunión en Florida, y la tregua comercial vence el **10 de enero**.",
+   "fuente": "EFE vía Yahoo Noticias; Reporte Asia"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MONTERREY",
+   "titular": "Llegó el frío a Monterrey",
+   "texto": "Con el **frente frío 12**, **Protección Civil de NL** prevé mínimas de **6 a 8 °C** al amanecer en el área metropolitana y de **0 a 2 °C** en la sierra. Abrígate y cuida a los huercos y a los abuelos.",
+   "fuente": "Quadratín Nuevo León; Publimetro"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "PAÍS",
+   "titular": "79 quejas por mexicanos reclutados",
+   "texto": "La secretaria de Gobernación, **Rosa Icela Rodríguez**, dijo que hay **79 quejas** por mexicanos presuntamente reclutados por **agencias privadas** pa' la guerra entre **Rusia y Ucrania**. La **SRE** ya se reunió con los embajadores de los dos países.",
+   "fuente": "EFE vía Infobae; MVS Noticias"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: la presi y Trump nomás se saludaron y el acuerdo de aranceles sigue en veremos. A ver si ora sí en las pláticas de la otra semana sale algo bueno pa' la raza de la maquila. Y mientras, abríguense, que el frío viene con todo."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "EFE vía Infobae y Yahoo Noticias, El Financiero, Mexican Times, Reporte Asia, Quadratín Nuevo León, Publimetro, MVS Noticias"
+  }
+ ]
+}

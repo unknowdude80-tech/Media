@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡KE PEX, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Miércoles 16 de diciembre",
+   "titulares": [
+    "Rusia y Ucrania cambian presos",
+    "El peso se agüitó tantito",
+    "NL ya tiene presupuesto 2027",
+    "México presidirá el G20 en 2029",
+    "Nvidia frena chips pa' China"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "Rusia y Ucrania cambian presos",
+   "texto": "El martes **15 de diciembre**, en la frontera con **Bielorrusia**, Rusia y Ucrania se regresaron **500 prisioneros de guerra cada uno**. Es la primera etapa: **Trump** dice que en total serán **3,404**, **1,702 por lado**, con mediación de **Estados Unidos**.",
+   "fuente": "CBS News; UPI"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso se agüitó tantito",
+   "texto": "El martes el dólar cerró en **$19.8966**, según **Banxico**: el peso perdió **0.43%** (8.55 centavos) contra el lunes. Y pónganse al tiro, que este **jueves 17** decide **Banxico** qué hace con la tasa, que anda en **6.25%**.",
+   "fuente": "El Tiempo MX; Heraldo Binario; Expansión"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "NUEVO LEÓN",
+   "titular": "NL ya tiene presupuesto 2027",
+   "texto": "Los del Congreso local aprobaron el **Paquete Fiscal 2027** por **176 mil 994 millones de pesos**, con **25 votos a favor, 13 en contra y 1 abstención**. Le quitaron el **préstamo de largo plazo** que pedía el gobierno estatal, y a los **51 municipios** les suben su parte del **20 al 23%**.",
+   "fuente": "Quadratín Nuevo León; Hora Cero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "PAÍS",
+   "titular": "México presidirá el G20 en 2029",
+   "texto": "Ya quedó en la **Declaración de Doral**, en Miami: **México va a presidir el G20 en 2029**, informó la **SRE**. Lo respaldaron países como **Brasil, Canadá, Australia, Indonesia, Corea del Sur y Turquía**.",
+   "fuente": "Uno TV; Latinus"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "Nvidia frena chips pa' China",
+   "texto": "Según **Reuters**, **Nvidia** dejó de mandar a China **cuatro chips de IA** que las reglas de EU sí le permiten vender, entre ellos el **L20** y el **RTX Pro 6000D**. No dijeron el motivo ni cuánto va a durar, y Nvidia no comentó.",
+   "fuente": "Reuters vía CNBC; TechCrunch"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: en medio de esa guerra, 500 prisioneros de cada lado ya van de regreso con su gente. Faltan más etapas pa' llegar a los 3,404, así que a ver si 'ora sí se cumple completo. Ojalá pronto se apague esa guerra."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "CBS News, UPI, El Tiempo MX, Heraldo Binario, Expansión, Quadratín Nuevo León, Hora Cero, Uno TV, Latinus, Reuters vía CNBC, TechCrunch"
+  }
+ ]
+}

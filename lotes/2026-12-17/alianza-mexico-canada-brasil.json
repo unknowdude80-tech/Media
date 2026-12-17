@@ -1,0 +1,14 @@
+{
+ "post": "alianza-mexico-canada-brasil",
+ "seccion": "economia",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "México, Canadá y Brasil *hacen equipo*", "personaje": "picos:explicando"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Se juntaron *en pleno G20*", "puntos": ["El **15 de diciembre**, en la cumbre del **G20** en Miami, **Claudia Sheinbaum**, **Lula da Silva** (Brasil) y **Mark Carney** (Canadá) firmaron una **declaración conjunta**.", "Es un **marco de cooperación** entre los tres, no un tratado comercial nuevo.", "Sus ministros van a armar un **plan de trabajo** y los tres se vuelven a juntar en **2027**.", "Brasil y Canadá le echaron porra a México pa' presidir el **G20 en 2029**."]},
+  {"tipo": "lista", "tag": "LOS 6 TEMAS", "titulo": "¿A qué le van a *entrar*?", "puntos": ["**Comercio** con reglas de la **OMC**, pa' todos parejo.", "**Minerales críticos**, los que piden las baterías y los chips.", "**Comida**: seguridad alimentaria y comercio del campo.", "**Medio ambiente** y clima.", "**Crimen organizado** que cruza fronteras.", "**Democracia** y **derechos humanos**."]},
+  {"tipo": "cita", "texto": "…usar el comercio como arma.", "autor": "Lula da Silva", "contexto": "Así le llamó a poner aranceles. G20, 15 de diciembre de 2026"},
+  {"tipo": "personaje", "quien": "picos:explicando", "tag": "Y CON EL VECINO", "texto": "Con Trump, todavía nada, raza: México salió del G20 sin acuerdo pa' bajar los aranceles a autos, acero y aluminio, y las pláticas siguen. Y Canadá ya va a negociar su propio tratado con Brasil."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Juntarse con Canadá y Brasil nos ayuda pa' que no dependamos tanto de EU, o nomás es foto? Échenle en los comentarios.", "fuentes": "EFE vía Diario de Yucatán (15 dic 2026); El Financiero con Bloomberg (15 dic 2026); Expansión (15 dic 2026); Diario Puntual (16 dic 2026)."}
+ ]
+}

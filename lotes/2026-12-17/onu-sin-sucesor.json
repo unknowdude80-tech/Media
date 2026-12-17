@@ -1,0 +1,69 @@
+{
+ "post": "onu-sin-sucesor",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "LA ONU",
+   "titulo": "¿La ONU se queda *sin jefe*?",
+   "personaje": "picos:sorprendido"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE PASÓ",
+   "cifra": "11",
+   "texto": "**votaciones** lleva el **Consejo de Seguridad** y nomás no sale quién va a suplir a **António Guterres**. La última fue el **miércoles 16 de diciembre**.",
+   "puntos": [
+    "A Guterres se le acaba el contrato el **31 de diciembre**.",
+    "Son **7 candidatos** y ninguno junta los votos que ocupa."
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "tag": "LA 11.ª VUELTA",
+   "titulo": "Votos a favor, *sin cuentos*",
+   "barras": [
+    [
+     "Grynspan",
+     10
+    ],
+    [
+     "Nusseibeh",
+     8
+    ],
+    [
+     "Grossi",
+     8
+    ]
+   ],
+   "unidad": "Votos a favor de 15",
+   "decimales": 0,
+   "eje_cero": true,
+   "nota": "Grynspan (Costa Rica), Nusseibeh (Emiratos Árabes Unidos), Grossi (Argentina). Ocupa 9 a favor y ningún \"no\" de los 5 permanentes. Fuentes: Infobae con agencias; Perfil (16 dic 2026)."
+  },
+  {
+   "tipo": "lista",
+   "tag": "CÓMO SE ELIGE",
+   "titulo": "Lo que tienes que *wachar*",
+   "puntos": [
+    "Pa' que salga, ocupa **9 votos a favor** y que **ninguno** de los 5 permanentes lo vete: **EU, Rusia, China, Francia y Reino Unido**.",
+    "**Grynspan** y **Nusseibeh** traen el apoyo de **3 de los 5** permanentes; **Grossi**, de **2**.",
+    "Si no hay acuerdo al **31 de diciembre**, se habla de poner a alguien **interino**.",
+    "La ONU **no tiene un protocolo** pa' quedarse sin jefe: también eso lo tendrían que acordar las potencias."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:esceptico",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás: son 193 países en la ONU y cinco con veto deciden quién la maneja. Ni en la junta de la colonia se aguanta eso, compare."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Ya toca quitarles el veto a los cinco grandotes o así está bien? Échenle en los comentarios.",
+   "fuentes": "Infobae con agencias (16 dic 2026); Perfil (16 dic 2026)."
+  }
+ ]
+}

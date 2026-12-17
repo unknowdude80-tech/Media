@@ -1,0 +1,66 @@
+{
+ "post": "debate-redes-menores-16",
+ "seccion": "debate",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "DEBATE",
+   "titulo": "¿Redes sociales hasta *los 16*?",
+   "personaje": "picos:pensativo"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE PASÓ",
+   "cifra": "4.7",
+   "texto": "**millones de cuentas** de menores de 16 bloquearon las plataformas en **Australia** en la **primera quincena de diciembre de 2025**, cuando entró su ley (el **10 de diciembre**).",
+   "puntos": [
+    "Ojo: no son 4.7 millones de morros fuera, porque uno puede tener varias cuentas.",
+    "En **marzo de 2026** cayeron otras **300 mil**."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "tag": "A UN AÑO",
+   "titulo": "Lo que dicen *los números*",
+   "puntos": [
+    "Entre los de **10 a 15 años**, los que tenían cuenta bajaron de **52.4% a 42.1%** en los primeros tres meses.",
+    "Muchos se la saltan: abren otra cuenta, o la app nunca les pidió comprobar su edad.",
+    "**Reddit** llevó la ley al máximo tribunal de Australia por **libertad de expresión**.",
+    "Unos **60 países** ya andan viendo cómo hacer algo parecido.",
+    "En México, en **octubre**, una comisión del **Senado** desechó prohibirlas a **menores de 15** y prefiere una ley de protección digital."
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tag": "DEBATE",
+   "titulo": "Los mejores argumentos *de cada lado*",
+   "lado_a": "PROHIBIR HASTA LOS 16",
+   "lado_b": "CUIDAR, NO PROHIBIR",
+   "a_favor": [
+    "Los aleja del acoso, del contenido feo y de los que se aprovechan de los morros.",
+    "Les quita presión a los papás: la regla es pareja pa' todos.",
+    "La que paga si falla es la plataforma, no la familia."
+   ],
+   "en_contra": [
+    "Se la saltan con otra cuenta y quedan menos vigilados.",
+    "Pueden quedar aislados o irse a apps con menos control.",
+    "Comprobar la edad pide más datos personales de todos."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Se armó, raza. Unos dicen que sin regla los morros andan solos en la jungla del celular; otros, que eso le toca a la casa y no al gobierno. Yo nomás pongo la mesa: ustedes deciden."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "VOTEN EN COMENTARIOS",
+   "titulo": "¿Ustedes de qué *lado* están?",
+   "texto": "¿Prohibir las redes a menores de 16 en México? Comenten SÍ o NO y díganme por qué.",
+   "fuentes": "Forbes Colombia (dic 2026); Diario Uno (10 dic 2026); elDiario.es con The Guardian (10 dic 2026); Infobae y Tribuna (14 oct 2026)."
+  }
+ ]
+}

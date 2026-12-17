@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Jueves 17 de diciembre",
+   "titulares": [
+    "El dólar ya tocó los 20",
+    "Adrián pide licencia pa' ir por NL",
+    "México, 7.º exportador del mundo",
+    "Chambas falsas pa' la guerra",
+    "Corea del Norte avienta otro misil"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El dólar ya tocó los 20",
+   "texto": "El miércoles el dólar cerró en **$20.0009**, según **Banxico**: el peso perdió **0.52%** (10.43 centavos) contra los **$19.8966** del martes. Y hoy **jueves 17** decide **Banxico** su tasa, que anda en **6.25%**.",
+   "fuente": "Heraldo Binario; Maya Comunicación; Potosí Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "NUEVO LEÓN",
+   "titular": "Adrián pide licencia pa' ir por NL",
+   "texto": "El Cabildo de Monterrey le aprobó por **unanimidad** a **Adrián de la Garza** una licencia **sin goce de sueldo** de hasta **100 días**, desde el **19 de diciembre**, pa' buscar la candidatura **PRI-PAN** a la gubernatura en **2027**. Encargado del despacho: **César Garza Villarreal**.",
+   "fuente": "SDP Noticias; El Porvenir; La Política Online"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "LA FERIA",
+   "titular": "México, 7.º exportador del mundo",
+   "texto": "Según el **COMCE**, México subió del **10.º al 7.º lugar** entre los que más exportan, arriba de **Japón, Francia e Italia**: **713 mil millones de dólares** de enero a octubre, como **30%** más que en 2025. Lo empujó el equipo pa' **centros de datos e IA**.",
+   "fuente": "La Silla Rota; SDP Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "Chambas falsas pa' la guerra",
+   "texto": "**Anthropic, OpenAI y Meta** dicen que tumbaron una red que ofrecía jale de chofer o técnico en Rusia y terminaba reclutando pa' el ejército. Se la atribuyen a la firma moscovita **Skala Technologies**, que **lo niega**. Anthropic contó **15** que llegaron a Rusia.",
+   "fuente": "Al Jazeera; The Kyiv Independent"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Corea del Norte avienta otro misil",
+   "texto": "El miércoles **16**, Corea del Norte lanzó **al menos un misil balístico de corto alcance** hacia el **mar Amarillo**, según el ejército de **Corea del Sur**. Fue un día después de anunciar que va a **reforzar su postura nuclear**.",
+   "fuente": "Infobae (AFP); Euronews"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: con el dólar en 20 pesos, lo que viene de fuera sale más caro. Hoy decide Banxico su tasa, así que pónganse al tiro. Y si les ofrecen chamba afuera muy chida, esculquen quién la ofrece."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Fuga!",
+   "fuentes": "Heraldo Binario, Maya Comunicación, Potosí Noticias, SDP Noticias, El Porvenir, La Política Online, La Silla Rota, Al Jazeera, The Kyiv Independent, Infobae (AFP), Euronews"
+  }
+ ]
+}

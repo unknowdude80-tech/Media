@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONDA, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Viernes 18 de diciembre",
+   "titulares": [
+    "Banxico dejó la tasa quieta",
+    "El dólar se bajó de los 20",
+    "Ya abrieron el Puente Nuevo",
+    "Meta les pone freno a los morros",
+    "De EU se van más de los que llegan"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "Banxico dejó la tasa quieta",
+   "texto": "En su último anuncio del año, **Banxico** dejó la tasa en **6.25%**, votación **4 a 1**: **Jonathan Heath** quería subirla a **6.50%**. Dice que la va a mantener así **por un tiempo prolongado** y subió su pronóstico de inflación pa'l **último trimestre de 2026** a **4%**.",
+   "fuente": "Banxico; Expansión; Bloomberg Línea"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El dólar se bajó de los 20",
+   "texto": "Después del anuncio de **Banxico**, el peso respiró: el jueves **17** el dólar cerró en **$19.9436**, según **Banxico**. Son **5.73 centavos** menos (**0.29%**) que los **$20.0009** del miércoles. En ventanilla de **Banamex**, nomás pa' que no se emocionen, andaba en **$20.46**.",
+   "fuente": "Heraldo Binario; El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MONTERREY",
+   "titular": "Ya abrieron el Puente Nuevo",
+   "texto": "El gobernador **Samuel García** inauguró el **Puente Nuevo**, pa' caminar sobre el **río Santa Catarina**: **206 metros** de largo, hasta **50 metros** de alto y **más de 800 toneladas** de acero. Une el **Obispado** con **Morones Prieto** y **Constitución**, y calculan **más de 7 mil** peatones al día.",
+   "fuente": "Info7; Quadratín Nuevo León"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "Meta les pone freno a los morros",
+   "texto": "Por un acuerdo con los estados de **EU**, **Instagram y Facebook** ya les avisan a los de **13 a 17 años** que descansen a los **15 minutos** seguidos y al llegar a **60 y 90 minutos** al día. En **febrero** viene un tope de **2 horas** diarias entre las dos apps, que solo los papás pueden quitar.",
+   "fuente": "Euronews; FM Mundo"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "De EU se van más de los que llegan",
+   "texto": "Según la **Oficina del Censo**, de **julio de 2025 a julio de 2026** salieron de **Estados Unidos** **28,344** migrantes más de los que llegaron: la primera vez en décadas. En **2024** la cuenta iba **2.7 millones** a favor de los que llegaban.",
+   "fuente": "Oficina del Censo de EU; EFE vía Diario Libre"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: con la tasa quieta en 6.25%, pos se me hace que los créditos no van a bajar pronto. Lo bueno es que el dólar regresó abajo de los 20. Antes de las compras de Navidad, saquen cuentas y pónganse al tiro."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sabres!",
+   "fuentes": "Banxico, Expansión, Bloomberg Línea, Heraldo Binario, El Financiero, Info7, Quadratín Nuevo León, Euronews, FM Mundo, Oficina del Censo de EU, EFE vía Diario Libre"
+  }
+ ]
+}

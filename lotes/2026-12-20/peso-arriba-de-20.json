@@ -1,0 +1,19 @@
+{
+ "post": "peso-arriba-de-20",
+ "seccion": "economia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "El dólar *se brincó* los 20", "personaje": "picos:molesto"},
+  {"tipo": "grafica", "tag": "CIERRES DE BANXICO", "titulo": "Así se fue *trepando*", "barras": [["Vie 11 dic", 19.8611], ["Jue 17 dic", 19.9436], ["Vie 18 dic", 20.1365]], "unidad": "Pesos por dólar, cierre de Banxico", "decimales": 4, "nota": "Fuentes: El Financiero; El Mañana; Infobae (18 dic 2026)."},
+  {"tipo": "dato", "tag": "LA SEMANA", "cifra": "1.39%", "texto": "**perdió el peso en la semana**: **27 centavos** del viernes 11 al viernes 18 de diciembre. Nomás el viernes se cayó **0.97%**.", "puntos": ["El jueves **17**, **Banxico** dejó su tasa en **6.25%** y dijo que así la va a dejar **\"por un tiempo prolongado\"**."]},
+  {"tipo": "lista", "tag": "¿POR QUÉ?", "titulo": "Lo que le pegó *al peso*", "puntos": [
+    "Un **dólar fuerte** en todo el mundo y menos ganas de arriesgarle a monedas como la nuestra.",
+    "Otros países subieron tasas (**Japón**, por ejemplo) y eso le quita lo atractivo a invertir en pesos.",
+    "Con **EU** seguimos sin trato: el **11 de diciembre**, su oficina de comercio (**USTR**) calificó de **\"irrazonable\"** la política industrial de México (**Sección 301**). Todavía **no hay arancel**.",
+    "Aparte se negocian los aranceles a **autos, acero y aluminio** (Sección 232) y la revisión del **T-MEC**."
+  ]},
+  {"tipo": "personaje", "quien": "picos:molesto", "tag": "EL PICOS DICE", "texto": "Pa' que me entiendan: refacciones, celulares, tenis… todo lo que viene de fuera se pone más caro con el dólar arriba de 20. Y los de traje de los dos lados, nomás echándose la bolita. A ver si ora sí cierran el trato antes de la cuesta de enero."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ya lo sintieron en el bolsillo o todavía no? Échenle en los comentarios.", "fuentes": "Banxico vía El Financiero, El Mañana e Infobae (18 dic 2026); Infobae (17 dic 2026); El Financiero (14 dic 2026); La Razón (12 dic 2026)."}
+ ]
+}

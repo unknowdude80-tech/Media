@@ -1,0 +1,22 @@
+{
+ "post": "cuba-trump-dos-anos",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "CUBA", "titulo": "Trump le puso *fecha* a Cuba", "personaje": "picos:sorprendido"},
+  {"tipo": "cita", "texto": "Algo muy dramático y positivo sucederá con Cuba antes de dos años, puede que ocurra incluso más rápido.", "autor": "Donald Trump", "contexto": "Mar-a-Lago, Florida, 18 de diciembre de 2026 (traducción de EFE)"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "La semana se puso *bien tensa*", "puntos": [
+    "Ese mismo viernes **18**, EU sancionó a **5 personas y 11 entidades** ligadas a Cuba, entre ellas dos importadoras de **paneles solares chinos**.",
+    "Trump también soltó: **\"No van a tener más opción que caer\"**.",
+    "Dijo que **por ahora no piensa** en una acción militar, pero medios de EU como **The Atlantic** han reportado posibles planes.",
+    "Desde **principios de 2026**, EU le aprieta a la isla con un **bloqueo de petróleo**."
+  ]},
+  {"tipo": "lista", "tag": "DEL OTRO LADO", "titulo": "La Habana *no se queda callada*", "puntos": [
+    "El **13 de diciembre**, **Miguel Díaz-Canel** dijo que las amenazas de ataque son **\"reales y crecientes\"**.",
+    "El canciller **Bruno Rodríguez** dijo que las sanciones buscan hacer sufrir al pueblo cubano y pidió **diálogo**.",
+    "Pesa lo de **Venezuela**: el **3 de enero**, EU hizo una operación militar en **Caracas** que terminó con la captura de **Nicolás Maduro**."
+  ]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Ira, raza: Cuba está a unos 150 km de Florida y lo que pase allá nos llega de rebote. Ojo: hasta hoy no hay nada confirmado de un ataque; son declaraciones y reportes de medios. Aquí les contamos con datos, no con chismes de WhatsApp."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Esto se queda en puras palabras o se viene algo gordo? Échenle en los comentarios.", "fuentes": "EFE vía El Informador (18 dic 2026); Proceso (18 dic 2026); la diaria (18 dic 2026); El Imparcial (13 dic 2026)."}
+ ]
+}

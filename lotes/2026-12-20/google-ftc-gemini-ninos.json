@@ -1,0 +1,23 @@
+{
+ "post": "google-ftc-gemini-ninos",
+ "seccion": "tecnologia",
+ "estilo": "barda",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "TECNOLOGÍA", "titulo": "Google paga *mil millones* de dólares", "personaje": "picos:explicando"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Lo que le *reclamaron*", "puntos": [
+    "La **FTC** (la Comisión Federal de Comercio de EU) acusa a Google de prenderles **Gemini**, su IA, **por defecto** a niños **menores de 13 años**, sin el aviso ni el permiso adecuado de los papás.",
+    "Es por la ley **COPPA**, que cuida los datos de los niños en internet en EU. Es la multa más grande bajo esa ley.",
+    "Google aceptó pagar pa' cerrar el caso; es una **orden propuesta** que todavía debe aprobar un **tribunal federal**."
+  ]},
+  {"tipo": "cita", "texto": "Los padres, no las empresas tecnológicas, deciden cuándo y cómo sus hijos interactúan con nuevas tecnologías poderosas.", "autor": "Christopher Mufarrige", "contexto": "Director de Protección al Consumidor de la FTC, 16 de diciembre de 2026 (traducción)"},
+  {"tipo": "lista", "tag": "LO QUE TIENE QUE HACER", "titulo": "Ora sí, *a cumplir*", "puntos": [
+    "Ofrecerles a los **menores de 13** un buscador **sin chat de IA**.",
+    "Que **papás y escuelas** puedan apagar Gemini **sin costo extra** ni represalias.",
+    "**Borrar** los datos de niños que juntó Gemini, salvo que los papás acepten guardarlos.",
+    "Google dice que la opción **sin IA** pa' escuelas llegará a **todo el mundo** en los próximos meses."
+  ]},
+  {"tipo": "personaje", "quien": "picos:esceptico", "tag": "EL PICOS DICE", "texto": "Ira nomás: ni los gigantes se salvan cuando les reclaman por los datos de los huercos. Bien por los papás de allá… ¿y acá qué? Checa el celular de tus morros y decide tú si traen la IA prendida, no la app."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Ustedes dejarían que sus morros usen IA pa' la tarea o se la apagan? Échenle en los comentarios.", "fuentes": "FTC vía Diario TI (16 dic 2026); Moncloa.com (17 y 19 dic 2026); KUTV (dic 2026)."}
+ ]
+}

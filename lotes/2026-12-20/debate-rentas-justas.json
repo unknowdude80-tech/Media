@@ -1,0 +1,27 @@
+{
+ "post": "debate-rentas-justas",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿Topar la renta *con la inflación*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Lo que aprobaron *en la CDMX*", "puntos": [
+    "El **16 de diciembre**, el **Congreso de la Ciudad de México** aprobó la **Ley de Rentas Justas** que mandó **Clara Brugada**.",
+    "La renta solo puede subir **una vez al año** y **no más que la inflación** del año anterior.",
+    "Ese tope ya existía desde **2024**; lo nuevo es que ahora **aplica aunque cambie el inquilino**.",
+    "Contratos de **mínimo un año**, prorrogables por otro, registro de contratos y una **defensoría gratuita** pa' los pleitos."
+  ]},
+  {"tipo": "dato", "tag": "LA MULTA", "cifra": "$46,924", "texto": "**es la multa máxima** pa'l casero que suba la renta más de lo permitido, y además tiene que **regresar lo que cobró de más**.", "puntos": ["La **Asociación de Bancos de México** advirtió que podría afectar a caseros que pagan su hipoteca con esa renta."]},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos *de cada lado*", "lado_a": "SÍ, TOPAR LA RENTA", "lado_b": "NEL, QUE SE NEGOCIE", "a_favor": [
+    "Protege al que renta de aumentos abusivos cada vez que se cambia.",
+    "Le da certeza a las familias pa' planear su gasto.",
+    "La vivienda es un derecho, no nomás un negocio, dicen sus defensores."
+  ], "en_contra": [
+    "Si no conviene rentar, los dueños sacan sus casas y hay menos opciones.",
+    "Con inquilino nuevo, el precio debería negociarse libre.",
+    "Le pega al casero que paga hipoteca con esa renta."
+  ]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que sin tope los caseros se pasan de lanza con cada inquilino nuevo; otros, que con tope nadie va a querer rentar y las casas se van a escasear. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Topar la renta con la inflación, aunque cambie el inquilino? Comenten SÍ o NO y díganme por qué.", "fuentes": "El Financiero (16 dic 2026); Crónica (16 dic 2026); Milenio (16 dic 2026)."}
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 21 de diciembre",
+   "titulares": [
+    "El dólar arrancó arriba de 20",
+    "Llega la segunda tormenta invernal",
+    "El papa aplaudió el indulto cubano",
+    "OpenAI presume otro problema del milenio",
+    "La CDMX presume menos homicidios"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El dólar arrancó arriba de 20",
+   "texto": "Nomás empezó la semana y el billete verde ya andaba arriba de los **20 pesos**: entre **$20.10** y **$20.13** en las primeras horas de este **lunes 21**. Y eso que **Banxico** dejó la tasa en **6.25%**. Si vas a comprar algo en dólares pa' Navidad, saca bien tus cuentas.",
+   "fuente": "N+; El Heraldo de México; ABC Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "CLIMA",
+   "titular": "Llega la segunda tormenta invernal",
+   "texto": "Hoy arranca el invierno y, según el **SMN**, el **frente frío 14** va a formar la **segunda tormenta invernal** de la temporada. En la **sierra de Nuevo León** esperan mínimas de **0 a 5 °C** con posibles heladas. Saquen la chamarra y tápenle bien a los huercos.",
+   "fuente": "SMN vía Uno TV; El Financiero; ABC Noticias"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MUNDO",
+   "titular": "El papa aplaudió el indulto cubano",
+   "texto": "En el Ángelus del domingo, **León XIV** dijo sentir \"profunda satisfacción\" por el indulto de Navidad que Cuba anunció el **15 de diciembre** pa' **709** presos. Pero ira: hasta el jueves solo iban **29** liberados, según el **Observatorio Cubano de Derechos Humanos**.",
+   "fuente": "EWTN Noticias; La Nación"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "OpenAI presume otro problema del milenio",
+   "texto": "**Dan Roberts**, de **OpenAI**, publicó que su IA resolvió la **conjetura de Birch y Swinnerton-Dyer**, uno de los **7 Problemas del Milenio**. Todavía nadie lo verifica por fuera: pa' llevarse el millón de dólares del **Instituto Clay**, tiene que publicarse y aguantar **2 años** de revisión.",
+   "fuente": "EFE vía Latinus; The Objective"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "PAÍS",
+   "titular": "La CDMX presume menos homicidios",
+   "texto": "En el **Día del Policía**, **Clara Brugada** dijo que los homicidios en la capital bajaron **20%** en su gobierno y que **2026** cierra con el menor número en dos décadas. También dio **-61%** en delitos de alto impacto contra **2019**. A ver si así sigue, raza.",
+   "fuente": "Proceso; Infobae"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el dólar arriba de 20 justo antes de Navidad le pega a lo que viene de fuera. No se avienten a comprar en dólares a lo loco. Saquen cuentas y pónganse al tiro."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "N+, El Heraldo de México, ABC Noticias, SMN vía Uno TV, El Financiero, EWTN Noticias, La Nación, EFE vía Latinus, The Objective, Proceso, Infobae"
+  }
+ ]
+}

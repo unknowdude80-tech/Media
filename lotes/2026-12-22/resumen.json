@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 22 de diciembre",
+   "titulares": [
+    "El peso se bajó de los 20",
+    "Sheinbaum: nada de intervención en Cuba",
+    "La ONU tendrá jefa interina",
+    "EU le pone candado a los chips",
+    "El PAN destapa el miércoles en Monterrey"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "LA FERIA",
+   "titular": "El peso se bajó de los 20",
+   "texto": "¡Órale! El **lunes 21** el dólar cerró en **$19.93** según **Banxico**, como **20 centavos** menos que el viernes (**$20.1365**). El peso ganó cerca de **1%** porque el dólar se aflojó en todo el mundo. Un respiro tantito antes de Navidad.",
+   "fuente": "El Financiero; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "PAÍS",
+   "titular": "Sheinbaum: nada de intervención en Cuba",
+   "texto": "En la mañanera desde **Tepic, Nayarit**, **Claudia Sheinbaum** pidió que **EU** no se meta militarmente en **Cuba**: \"Las intervenciones no llevan a nada bueno, nunca\". Dijo que pa' los problemas \"para eso está Naciones Unidas; para eso está el diálogo\", y pidió quitar el bloqueo energético a la isla.",
+   "fuente": "N+; UnoTV; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MUNDO",
+   "titular": "La ONU tendrá jefa interina",
+   "texto": "El **Consejo de Seguridad** no se puso de acuerdo pa'l sucesor de **António Guterres**, que se va el **31 de diciembre**. Así que recomendó por aclamación a la guyanesa **Catherine Pollard** como secretaria general interina, del **1 de enero al 28 de febrero de 2027**. Falta el sí de la **Asamblea General**.",
+   "fuente": "Noticias ONU; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "EU le pone candado a los chips",
+   "texto": "La **Cámara de Representantes** de **EU** aprobó **331 a 0** un paquete pa' controlar la exportación de chips de IA; el **Senado** ya lo había pasado por unanimidad. Pide candados pa' que los chips no se desvíen a países rivales como **China**. Ahora le toca a **Trump** firmarlo o no.",
+   "fuente": "CNBC; PBS"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MONTERREY",
+   "titular": "El PAN destapa el miércoles en Monterrey",
+   "texto": "**Policarpo Flores**, dirigente estatal del **PAN**, dijo que este **miércoles 23** anuncian quién va por la alcaldía de **Monterrey**: **Lorena de la Garza** o **Fernando Margáin**. Va el que tenga más preferencia electoral, y descartó fractura. Ira nomás, ya se calienta el 2027.",
+   "fuente": "Milenio; ABC Noticias"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:riendose",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: el peso se recuperó tantito y se bajó de los 20, ¡qué chido! Pero no se confíen, que esto sube y baja de volada. Si van a comprar algo en dólares pa' Navidad, chequen el tipo de cambio antes y no se avienten a lo loco."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Yasta!",
+   "fuentes": "El Financiero, Infobae, N+, UnoTV, Noticias ONU, CNBC, PBS, Milenio, ABC Noticias"
+  }
+ ]
+}

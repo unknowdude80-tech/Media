@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ HONGO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Miércoles 23 de diciembre",
+   "titulares": [
+    "Condenan al equipo médico de Maradona",
+    "Rayadas cayó en una final de miedo",
+    "Vienen más de 80 rutas aéreas",
+    "El peso aguanta abajo de los 20",
+    "Europa reclama por los chips"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "Condenan al equipo médico de Maradona",
+   "texto": "El **Tribunal Oral en lo Criminal N.º 7 de San Isidro**, en **Argentina**, condenó por unanimidad a **seis** del equipo de salud de **Diego Maradona**. Al médico **Leopoldo Luque** le dieron **10 años**. Todavía pueden apelar, así que por ahora **nadie quedó detenido**.",
+   "fuente": "COPE; El Observador"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "MONTERREY",
+   "titular": "Rayadas cayó en una final de miedo",
+   "texto": "Las **Rayadas** empataron **3-3** con el **América** en el **Estadio Azteca**, pero perdieron **7-5** en el global de la final del **Apertura 2026** de la **Liga MX Femenil**. Chale, el América es bicampeón. Fueron **74,095** aficionados, récord de la liga.",
+   "fuente": "Claro Sports; En Juego"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "LA FERIA",
+   "titular": "Vienen más de 80 rutas aéreas",
+   "texto": "**Josefina Rodríguez Zamora**, secretaria de **Turismo**, dijo en la mañanera que en **2027** abrirán **más de 80 rutas** nacionales e internacionales; **23** arrancan entre **enero y mayo**. De enero a octubre de 2026 llegaron **83.3 millones** de visitantes internacionales.",
+   "fuente": "El Informador (EFE); Crónica"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "LA FERIA",
+   "titular": "El peso aguanta abajo de los 20",
+   "texto": "El **martes 22** el dólar cerró en **$19.9491** según **Banxico**, casi igualito que el lunes. O sea, el peso sigue abajo de los **20** a dos días de Navidad. Si van a cambiar dólares, chequen el tipo de cambio antes, raza.",
+   "fuente": "El Mañana; Heraldo Binario; El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "Europa reclama por los chips",
+   "texto": "La **Unión Europea** dijo que \"lamenta\" que el **Congreso de EU** aprobara la **Ley MATCH**, que pone controles a la exportación de chips y de equipo pa' fabricarlos. **Ursula von der Leyen** dice que le pegaría hasta a sus socios. Falta que **Trump** la firme.",
+   "fuente": "Euronews; Infobae (EFE)"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira, raza: a seis años de la muerte de Maradona, un tribunal dijo que su equipo médico sí tuvo responsabilidad. Pero ojo, todavía pueden apelar, así que esto no se acaba. Lo que hay, sin cuentos."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "COPE, El Observador, Claro Sports, En Juego, El Informador (EFE), Crónica, El Mañana, Heraldo Binario, El Financiero, Euronews, Infobae (EFE)"
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "post": "debate-seguros-medicos",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "DEBATE", "titulo": "¿Más reglas a los *seguros médicos*?", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE CAMBIÓ", "titulo": "Lo que trae *la reforma*", "puntos": [
+    "Salió en el **DOF** el **23 de diciembre** y entró en vigor el **24**. Cambia **5 leyes** y toca a más de **14 millones** de asegurados.",
+    "Los **hospitales privados** deben publicar y tener al día un **catálogo con sus precios**: servicios, insumos y paquetes.",
+    "En **urgencias**, te tienen que atender **de volada**, sin esperar el OK de la aseguradora ni el pago.",
+    "La aseguradora tiene **4 horas** pa' decirte qué va a hacer y **24 horas** pa' decirte si te cubre.",
+    "Hospitales y aseguradoras tendrán un **plazo pa' adaptarse**."
+  ]},
+  {"tipo": "dato", "tag": "LA MULTA", "cifra": "110 mil UMA", "texto": "**es la multa máxima** pa' la aseguradora que no cumpla con su línea de urgencias y sus plazos: **más de 12 millones de pesos**.", "puntos": ["El gobierno dice que la reforma **no trae un aumento automático** de las pólizas; especialistas advierten que **sí podrían encarecerse**."]},
+  {"tipo": "versus", "tag": "DEBATE", "titulo": "Los mejores argumentos *de cada lado*", "lado_a": "SÍ, QUE HAYA REGLAS", "lado_b": "NEL, VA A SALIR MÁS CARO", "a_favor": [
+    "Con precios a la vista se acaban los cargos sorpresa en la cuenta del hospital.",
+    "En una urgencia primero te atienden y luego se arreglan los papeles.",
+    "Le da más armas al asegurado frente a la aseguradora, que antes tenía la sartén por el mango."
+  ], "en_contra": [
+    "Especialistas advierten que las pólizas podrían subir y menos gente se aseguraría.",
+    "Si cada quien elige hospital, pueden ir a los más caros y eso encarece a todos.",
+    "No le baja a lo que cobran los hospitales, que es lo que más sube, dicen sus críticos."
+  ]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Se armó, raza. Unos dicen que por fin el asegurado deja de ir a ciegas; otros, que con tanta regla el seguro va a salir más caro y menos raza lo va a poder pagar. Yo nomás pongo la mesa: ustedes deciden."},
+  {"tipo": "cierre", "tag": "VOTEN EN COMENTARIOS", "titulo": "¿Ustedes de qué *lado* están?", "texto": "¿Le hacían falta reglas a los seguros médicos aunque las pólizas pudieran subir? Comenten SÍ o NO y díganme por qué.", "fuentes": "Sopitas (23 dic 2026); La Revista Peninsular (23 dic 2026); Chilango (dic 2026); N+ (14 dic 2026); Por Esto (3 dic 2026)."}
+ ]
+}

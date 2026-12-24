@@ -1,0 +1,19 @@
+{
+ "post": "inflacion-navidena",
+ "seccion": "economia",
+ "estilo": "atardecer",
+ "temporada": "navidad",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "La cena navideña *salió más cara*", "personaje": "picos:sorprendido"},
+  {"tipo": "dato", "tag": "LO QUE DIJO EL INEGI", "cifra": "4.68%", "texto": "**fue la inflación anual** en la primera quincena de diciembre, según el **INEGI** (23 de diciembre). Hace un año andaba en **3.72%**.", "puntos": ["Nomás en la quincena, los precios subieron **1.02%**. En la misma quincena de 2025 fue **0.17%**."]},
+  {"tipo": "grafica", "tag": "LO QUE MÁS SUBIÓ", "titulo": "El jitomate se puso *bien perro*", "barras": [["Tours", 11.09], ["Papa", 11.20], ["Nopales", 22.67], ["Calabacita", 24.33], ["Avión", 24.49], ["Jitomate", 58.20]], "unidad": "% de aumento en la primera quincena de diciembre", "decimales": 2, "eje_cero": true, "nota": "Fuente: INEGI, INPC 1.ª quincena de diciembre de 2026 (23 dic 2026)."},
+  {"tipo": "lista", "tag": "LO QUE HAY QUE WACHAR", "titulo": "Lo que hay, *sin cuentos*", "puntos": [
+    "El **jitomate** solito aportó **0.502** de los **1.02 puntos** que subieron los precios en la quincena: casi la mitad.",
+    "**Frutas y verduras** subieron **13.49%** en la quincena y **33.48%** en un año.",
+    "Quitando lo que brinca mucho (la **subyacente**), la inflación fue de **3.77%**.",
+    "No todo subió: el **tomate verde** bajó **3.10%** y los **autos**, **0.16%**."
+  ]},
+  {"tipo": "personaje", "quien": "picos:molesto", "tag": "EL PICOS DICE", "texto": "Pa' la salsa de la carne asada ya ocupas crédito, raza. Y ojo: en enero el mínimo sube 10.5%, pero si la comida sigue trepando así, el aumento se nos va en el mandado. A ver si los de traje le echan ojo antes de la cuesta de enero."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Qué fue lo que más les dolió comprar pa' la cena? Échenlo en los comentarios.", "fuentes": "INEGI, boletín INPC 807/26 (23 dic 2026); Aristegui Noticias (24 dic 2026); Radio Fórmula (23 dic 2026)."}
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "post": "clint-eastwood",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "CINE", "titulo": "Se nos fue *Clint Eastwood*", "personaje": "picos:pensativo"},
+  {"tipo": "lista", "tag": "LO QUE PASÓ", "titulo": "Lo que se sabe, *sin cuentos*", "puntos": [
+    "Murió el **martes 22 de diciembre**, a los **96 años**, en su rancho de **Carmel, California**.",
+    "Fue por **causas naturales**, según el comunicado de su familia que dio a conocer su portavoz, **Susie Arons**.",
+    "Nació el **31 de mayo de 1930** en **San Francisco**.",
+    "Además de actor y director, fue **alcalde de Carmel** de **1986 a 1988**."
+  ]},
+  {"tipo": "dato", "tag": "SUS ÓSCARES", "cifra": "4", "texto": "**Óscares ganó**: mejor película y mejor director por **\"Los imperdonables\"** (1992) y otra vez los dos por **\"Golpes del destino\"** (Million Dollar Baby, 2004)."},
+  {"tipo": "lista", "tag": "SUS CLÁSICOS", "titulo": "Las que tienes *que wachar*", "puntos": [
+    "Las de vaqueros de **Sergio Leone**: **\"Por un puñado de dólares\"**, **\"La muerte tenía un precio\"** y **\"El bueno, el malo y el feo\"**.",
+    "**\"Harry el Sucio\"** (1971), el policía más rudo del cine.",
+    "**\"Río Místico\"** (2003) y **\"Gran Torino\"** (2008).",
+    "Su última como director: **\"Jurado n.º 2\"** (2024)."
+  ]},
+  {"tipo": "personaje", "quien": "picos:pensativo", "tag": "EL PICOS DICE", "texto": "Con mi apá veíamos sus películas de vaqueros en la tele los domingos, raza. Un vato que chambeó hasta pasados los 90 años. Fue alcalde de su pueblo un rato y regresó a lo suyo, sin pegarse al hueso. Descanse en paz."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Cuál es su película favorita de Clint Eastwood? Échenla en los comentarios.", "fuentes": "CBS News (23 dic 2026); Univision (23 dic 2026); ¡Hola! (23 dic 2026); Telemundo (23 dic 2026)."}
+ ]
+}

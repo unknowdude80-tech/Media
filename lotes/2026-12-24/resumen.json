@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Jueves 24 de diciembre",
+   "titulares": [
+    "Rusia y Ucrania pactan tregua navideña",
+    "La inflación se puso bien perro",
+    "Nuevas reglas pa' tu seguro médico",
+    "En China no te corren por la IA",
+    "Se nos fue Clint Eastwood"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "Rusia y Ucrania pactan tregua navideña",
+   "texto": "Desde las **00:01 del jueves 24** (hora de Moscú) corre una tregua de **48 horas** entre **Rusia** y **Ucrania**. Es la primera de **tres pausas** pactadas este mes; las otras, del **31 de diciembre al 2 de enero** y del **6 al 8 de enero**. Antes, los bombardeos rusos dejaron al menos **seis muertos** en **Kiev**.",
+   "fuente": "DW (AFP); Moncloa.com; La Región"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "La inflación se puso bien perro",
+   "texto": "El **INEGI** reportó inflación anual de **4.68%** en la primera quincena de diciembre, la más alta desde octubre de **2024**. El **jitomate** subió **58.20%** en la quincena y los **vuelos**, **24.49%**. Chale, la cena de Nochebuena sale más cara.",
+   "fuente": "Expansión; Excélsior"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "TU BOLSILLO",
+   "titular": "Nuevas reglas pa' tu seguro médico",
+   "texto": "El **23 de diciembre** salió en el **DOF** la reforma a **cinco leyes** de seguros de gastos médicos, y arranca **hoy 24**. Los hospitales privados tendrán que **publicar sus precios** y darle a los internados su **cuenta desglosada cada día**. Lo de **urgencias** entra hasta **junio de 2027**.",
+   "fuente": "La Silla Rota; Merca2.0"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "En China no te corren por la IA",
+   "texto": "Un **tribunal de Pekín** dijo que fue **ilegal** correr a una ingeniera de **pruebas de software** porque la empresa se pasó a la **IA**. Ira nomás: su chamba no desapareció, nomás se la pasaron a otros, y meterle IA fue **decisión de la empresa**.",
+   "fuente": "Infobae; DiarioBitcoin"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Se nos fue Clint Eastwood",
+   "texto": "Murió **Clint Eastwood** a los **96 años**, en su rancho de **Carmel, California**, por **causas naturales**, según la portavoz de su familia. Actor y director, ganó el **Óscar** por **\"Sin perdón\"**. Una leyenda del cine, raza.",
+   "fuente": "elDiario.es; ¡Hola!"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "La neta, raza: ojalá estas 48 horas de tregua sí se respeten y la gente de allá pueda pasar la Navidad en paz. Ya vienen otras dos pausas, así que hay que wachar si aguantan. Lo que hay, sin cuentos."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Ahí nos vidrios!",
+   "fuentes": "DW (AFP), Moncloa.com, La Región, Expansión, Excélsior, La Silla Rota, Merca2.0, Infobae, DiarioBitcoin, elDiario.es, ¡Hola!"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡KE PEX, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Viernes 25 de diciembre",
+   "titulares": [
+    "El papa pidió paz en Nochebuena",
+    "La Magna vuelve a traer descuentito",
+    "Trump dice que sí firma",
+    "Hoy el metro arranca más tarde",
+    "Soltaron a 70 pa' Navidad"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "El papa pidió paz en Nochebuena",
+   "texto": "El papa **León XIV** dio su **segunda misa de Nochebuena** en la **Basílica de San Pedro**. En la homilía pidió: **\"Que esta paz de la Navidad pueda crecer y difundirse hoy, en todo el mundo\"**. Lo acompañaron **diez niños** de distintos países.",
+   "fuente": "El Tiempo; Reto Diario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "La Magna vuelve a traer descuentito",
+   "texto": "Del **26 al 31 de diciembre**, Hacienda le da a la **Magna** un estímulo de **2.40%** en el **IEPS**, después de una semana sin nada. La **Premium** sigue **sin estímulo** y el **diésel** trae **47.12%**. Ya salió en el **DOF**.",
+   "fuente": "Expansión; Cadena Política"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "TECNOLOGÍA",
+   "titular": "Trump dice que sí firma",
+   "texto": "El Congreso de EU aprobó por **unanimidad** una ley que aprieta la venta de **chips avanzados de IA** a **China**. Trump dijo a **NBC News** que \"puede causar muchos problemas, pero lo voy a firmar\". China ya advirtió que tomará **\"contramedidas\"**.",
+   "fuente": "El Universal (EFE); Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MONTERREY",
+   "titular": "Hoy el metro arranca más tarde",
+   "texto": "Ponte trucha: hoy **viernes 25** el **Metro** y el **Transmetro** empiezan a dar servicio hasta las **7:00 de la mañana**, según **Metrorrey**. Anoche cerraron a las **23:00**. Los camiones también traen horario especial; checa tu ruta.",
+   "fuente": "MVS Noticias; POSTA"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MONTERREY",
+   "titular": "Soltaron a 70 pa' Navidad",
+   "texto": "El municipio de **Monterrey** liberó a **70 detenidos** (**64 hombres** y **6 mujeres**) por **faltas administrativas** pa' que pasaran **Nochebuena y Navidad** en casa. Salieron del **Parque Alamey**. Ira: a los detenidos por **delitos** no les tocó.",
+   "fuente": "Excélsior; N+"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "La neta, raza: el papa pidió paz pa' todo el mundo y eso es lo que todos queremos en esta Navidad. Que se respire tranquilidad en las casas, en la colonia y en los países que andan en guerra. Lo que hay, sin cuentos."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Fuga!",
+   "fuentes": "El Tiempo, Reto Diario, Expansión, Cadena Política, El Universal (EFE), Infobae, MVS Noticias, POSTA, Excélsior, N+"
+  }
+ ]
+}

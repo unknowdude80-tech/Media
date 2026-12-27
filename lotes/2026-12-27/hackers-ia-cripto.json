@@ -1,0 +1,18 @@
+{
+ "post": "hackers-ia-cripto",
+ "seccion": "tecnologia",
+ "estilo": "noche",
+ "slides": [
+  {"tipo": "portada", "tag": "TECNOLOGÍA", "titulo": "Hackers usaron la IA pa' robar *cripto*", "personaje": "picos:sorprendido"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "+400 mdd", "texto": "en criptomonedas se robó la red que el **FBI** llama **\"FaceStealer\"**, ligada a grupos de **Corea del Norte**, según el **Wall Street Journal** (25 de diciembre).", "puntos": ["Hay archivos de **más de 1,400 víctimas** en todo el mundo, entre inversionistas, fundadores de empresas y expertos en ciberseguridad."]},
+  {"tipo": "grafica", "tag": "LOS CHATBOTS QUE USARON", "titulo": "Días que le dieron *a cada IA*", "barras": [["Grok", 39], ["Claude", 49], ["ChatGPT", 107], ["Gemini", 121]], "unidad": "Días con uso de cada chatbot, en un año de registros", "decimales": 0, "eje_cero": true, "nota": "Fuente: análisis del Wall Street Journal, vía Seoul Economic Daily y DiarioBitcoin (26 dic 2026)."},
+  {"tipo": "lista", "tag": "ASÍ LE HACÍAN", "titulo": "Lo que hay, *sin cuentos*", "puntos": [
+    "Se metían a la cuenta de alguien y desde ahí le mandaban a sus contactos una **videollamada falsa**.",
+    "Luego salía un supuesto **error de audio** y te pedían instalar un \"arreglo\" que traía **virus** y grababa tu cámara.",
+    "Con la IA escribían **código malicioso**, analizaban lo robado y escogían a quién engañar.",
+    "**OpenAI** y **Anthropic** dicen que cerraron sus cuentas a principios de año; **Google**, que prohíbe usar su IA pa' ataques. El servidor siguió jalando hasta el **12 de diciembre**."
+  ]},
+  {"tipo": "personaje", "quien": "picos:explicando", "tag": "EL PICOS DICE", "texto": "Ponte trucha, compare: si un compa te manda una videollamada rara y te pide instalar algo pa' que jale el audio, nel. Mejor márcale por teléfono y pregúntale si de veras es él."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Las empresas de IA deberían responder por lo que hacen con sus chatbots? Échenlo en los comentarios.", "fuentes": "Seoul Economic Daily (26 dic 2026); Crypto Briefing (26 dic 2026); DiarioBitcoin (26 dic 2026), con base en The Wall Street Journal (25 dic 2026)."}
+ ]
+}

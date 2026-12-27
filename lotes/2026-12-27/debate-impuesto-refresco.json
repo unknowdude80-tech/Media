@@ -1,0 +1,64 @@
+{
+ "post": "debate-impuesto-refresco",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "DEBATE",
+   "titulo": "¿Más impuesto al *refresco*?",
+   "personaje": "picos:explicando"
+  },
+  {
+   "tipo": "dato",
+   "tag": "LO QUE VIENE",
+   "cifra": "$3.2010",
+   "texto": "**por litro** será el IEPS al refresco con azúcar desde el **1 de enero de 2027**. Hoy es de **$3.0818**.",
+   "puntos": [
+    "No es impuesto nuevo: Hacienda lo actualiza con la **inflación** (factor de **1.0387**), como dice la ley. Ya salió en el **DOF**.",
+    "Los **light** pasan de **$1.50** a **$1.5580** por litro."
+   ]
+  },
+  {
+   "tipo": "lista",
+   "tag": "CÓMO VENIMOS",
+   "titulo": "En 2026 casi *se duplicó*",
+   "puntos": [
+    "En **2025** el refresco con azúcar pagaba **$1.64** por litro de IEPS.",
+    "En **2026** brincó a **$3.0818**: un **87%** más. Y los light, que no pagaban nada, empezaron a pagar **$1.50**.",
+    "Hacienda les dice **\"impuestos saludables\"**: la idea es que se compre menos y mejore la salud.",
+    "Ojo: el impuesto lo paga la refresquera; cuánto te sube a ti en la tiendita depende de **cada marca**."
+   ]
+  },
+  {
+   "tipo": "versus",
+   "tag": "DEBATE",
+   "titulo": "Así se pone *la cosa*",
+   "lado_a": "SÍ, QUE LE SUBAN",
+   "lado_b": "NEL, YA ESTUVO",
+   "a_favor": [
+    "Más caro el refresco, menos refresco, sobre todo entre los morros.",
+    "La diabetes y la obesidad le pegan machín a México.",
+    "Es nomás la inflación: si no se ajusta, el impuesto pierde fuerza."
+   ],
+   "en_contra": [
+    "Le pega más al que gana menos: cada peso del mandado cuenta.",
+    "Las tienditas de la esquina venden menos.",
+    "La lana no va etiquetada pa' salud, dicen sus críticos."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Se armó, raza. Unos dicen que el impuesto cuida la salud de la raza; otros, que nomás le saca más lana al bolsillo del que menos tiene. Yo nomás pongo la mesa: ustedes deciden."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "VOTEN EN COMENTARIOS",
+   "titulo": "¿Ustedes de qué *lado* están?",
+   "texto": "¿Está bien que el refresco pague cada año más impuesto? Comenten SÍ o NO y díganme por qué.",
+   "fuentes": "Expansión (22 dic 2026); Luz Noticias (26 dic 2026); Infobae (24 dic 2026); El Economista vía Yahoo Noticias (3 dic 2026)."
+  }
+ ]
+}

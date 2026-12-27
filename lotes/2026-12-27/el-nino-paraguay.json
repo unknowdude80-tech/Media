@@ -1,0 +1,64 @@
+{
+ "post": "el-nino-paraguay",
+ "seccion": "mundo",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "MUNDO",
+   "titulo": "El Niño está pegando *duro* en Sudamérica",
+   "icono": "cloud-rain-wind"
+  },
+  {
+   "tipo": "dato",
+   "tag": "PARAGUAY",
+   "cifra": "28",
+   "texto": "**muertos** van en Paraguay por las inundaciones de diciembre, según las autoridades (corte del **25 de diciembre**).",
+   "puntos": [
+    "El presidente **Pedro Alliana** decretó **\"catástrofe climática\"** en todo el país por **120 días** y mandó a las Fuerzas Armadas a evacuar y a contener el agua."
+   ]
+  },
+  {
+   "tipo": "grafica",
+   "tag": "EL RÍO PARAGUAY",
+   "titulo": "El río rompió *su récord*",
+   "barras": [
+    [
+     "Récord de mayo de 1983",
+     9.01
+    ],
+    [
+     "24 de diciembre de 2026",
+     9.02
+    ]
+   ],
+   "unidad": "Metros en el puerto de Asunción",
+   "decimales": 2,
+   "eje_cero": true,
+   "nota": "Fuente: ANNP vía AFP, en Infobae (25 dic 2026)."
+  },
+  {
+   "tipo": "lista",
+   "tag": "LO QUE HAY",
+   "titulo": "Lo que hay, *sin cuentos*",
+   "puntos": [
+    "La **Organización Meteorológica Mundial** dice que este El Niño **2026-2027** es **\"el más intenso\"** desde que hay registros modernos, en **1950**.",
+    "En **Asunción** hay **miles de familias** en refugios y el agua ya se metió al puerto y a calles cerca del **Palacio de López**.",
+    "**Bolivia**, **Ecuador** y **Perú** también reportan muertos por lluvias, deslaves y calor extremo.",
+    "Y no se ve el fin: el meteorólogo **Eduardo Mingo** avisó: **\"Tendremos más lluvia antes de que termine el año\"**."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Esto no es pa' carrilla, raza. Hay miles de familias que pasaron la Navidad en un refugio, con el agua hasta la puerta. Un abrazo pa' toda la raza de Paraguay y de Sudamérica que la está pasando gacho."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Creen que nuestras ciudades están listas pa' un golpe así del clima? Échenlo en los comentarios.",
+   "fuentes": "Infobae (25 dic 2026); Diario Libre (25 dic 2026); RFI vía El Deber (27 dic 2026); EFE vía Infobae (26 dic 2026)."
+  }
+ ]
+}

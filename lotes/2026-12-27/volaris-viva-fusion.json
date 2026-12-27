@@ -1,0 +1,18 @@
+{
+ "post": "volaris-viva-fusion",
+ "seccion": "economia",
+ "estilo": "barda",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "Volaris y Viva *ya son uno*", "personaje": "picos:esceptico"},
+  {"tipo": "dato", "tag": "LO QUE PASÓ", "cifra": "55", "texto": "de las **85 rutas** donde hoy se topan Volaris y Viva se quedarían **con una sola aerolínea**: el nuevo **Grupo Más Vuelos**.", "puntos": ["La **Comisión Nacional Antimonopolio (CNA)** le dio el sí a la fusión, pero con condiciones. Viva espera cerrar el trato a principios de **2027**."]},
+  {"tipo": "grafica", "tag": "MIENTRAS ESPERABAN EL SÍ", "titulo": "El boleto se puso *bien perro*", "barras": [["Volaris 2025", 40], ["Volaris 2026", 48], ["Viva 2025", 39.3], ["Viva 2026", 41.7]], "unidad": "Dólares de tarifa base promedio, enero a septiembre", "decimales": 1, "eje_cero": true, "nota": "Fuente: reportes financieros de las aerolíneas, vía Reforma/Vanguardia y Tiempo (23 dic 2026)."},
+  {"tipo": "lista", "tag": "LO QUE LES PIDIÓ LA CNA", "titulo": "Lo que tienes que *wachar*", "puntos": [
+    "Vender **al menos la mitad** de los boletos al precio más bajo y tener la **tarifa promedio por asiento más baja del continente**.",
+    "El **equipaje** en vuelos nacionales nomás puede subir **lo de la inflación**.",
+    "Meter **1.4 millones de asientos** más cada año y abrir **al menos 45 rutas nuevas**.",
+    "No recortarle a pilotos y sobrecargos. Y si no cumplen, **se les puede deshacer la fusión**."
+  ]},
+  {"tipo": "personaje", "quien": "picos:molesto", "tag": "EL PICOS DICE", "texto": "Ira nomás: en Monterrey–Puerto Vallarta, Volaris bajó de 60 a 30 vuelos al mes, Viva de 102 a 90, y el boleto subió 40%. Las condiciones se ven chilas en papel; a ver si la CNA sí las vigila."},
+  {"tipo": "cierre", "titulo": "¿Y usted qué opina, *mi raza*?", "texto": "¿Con una sola aerolínea grandota vamos a volar más barato o más caro? Échenlo en los comentarios.", "fuentes": "Animal Político (23 dic 2026); El CEO (23 dic 2026); Vanguardia con información de Reforma (23 dic 2026); Tiempo (23 dic 2026)."}
+ ]
+}

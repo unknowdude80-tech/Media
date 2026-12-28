@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONDA, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Lunes 28 de diciembre",
+   "titulares": [
+    "Mañanitas heladas en Monterrey",
+    "El gas subió 15 centavos",
+    "Cuba: México pide diálogo",
+    "Serbia: ganó el profe",
+    "Nueva York le pone reglas a la IA"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MONTERREY",
+   "titular": "Mañanitas heladas en Monterrey",
+   "texto": "Por el **frente frío 15**, **Protección Civil de Nuevo León** pronostica pa' hoy **lunes 28** una mínima de **7 °C** y una máxima de **20 °C** en Monterrey; mañana, de **8 a 18 °C**. En la zona **montañosa** puede bajar hasta **-2 °C** y no se descartan heladas.",
+   "fuente": "MVS Noticias; El Horizonte"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El gas subió 15 centavos",
+   "texto": "Del **27 de diciembre al 2 de enero**, el tope del **gas LP** en **Monterrey** es de **$21.24 por kilo** y **$11.47 por litro**, según la **Comisión Nacional de Energía**. La semana pasada andaba en **$21.09** y **$11.39**. Ira: es precio máximo; te pueden cobrar menos, pero no más.",
+   "fuente": "Acento21; TV Azteca; UnoTV"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "PAÍS",
+   "titular": "Cuba: México pide diálogo",
+   "texto": "La **SRE** sacó un comunicado y **Sheinbaum** lo compartió: México rechaza la **amenaza o el uso de la fuerza** contra **Cuba**, incluida **cualquier intervención militar**, y pide **diálogo**. También respalda el **fin del embargo** (resolución **81/7** de la ONU).",
+   "fuente": "Proceso; Infobae"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MUNDO",
+   "titular": "Serbia: ganó el profe",
+   "texto": "**Radomir Saičić**, profe de **química** de **65 años** y candidato de la **Lista Estudiantil**, ganó la presidencia de **Serbia**. La proyección de **CRTA** le da **83.7%** y los estudiantes dicen **86.6%**. El partido de **Vučić** no metió candidato. Falta el **resultado oficial**.",
+   "fuente": "Infobae; Euronews"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "Nueva York le pone reglas a la IA",
+   "texto": "El **1 de enero de 2027** arranca la **Ley RAISE** en **Nueva York**: las empresas que hacen los modelos de IA más grandes tendrán **72 horas** pa' reportar un **incidente grave**. Si no cumplen, multas de hasta **1 millón de dólares** la primera vez y **3 millones** si reinciden.",
+   "fuente": "Infobae; News USA Today"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "La neta, raza: estas mañanas van a estar bien frías hasta el miércoles, así que saca la chamarra del ropero. Y ponte al tiro con los morros y los abuelos, como pide Protección Civil. Lo que hay, sin cuentos."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sabres!",
+   "fuentes": "MVS Noticias, El Horizonte, Acento21, TV Azteca, UnoTV, Proceso, Infobae, Euronews, News USA Today"
+  }
+ ]
+}

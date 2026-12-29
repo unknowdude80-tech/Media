@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ONCE, MI RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Martes 29 de diciembre",
+   "titulares": [
+    "EE.UU. atacó La Habana",
+    "México pide parar los ataques",
+    "El peso se arrimó a 20",
+    "Viva canceló vuelos desde Monterrey",
+    "China le arma ley a la IA"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "EE.UU. atacó La Habana",
+   "texto": "El **lunes 28**, **Trump** ordenó atacar un **astillero naval** e instalaciones militares en el puerto de **La Habana**. **Díaz-Canel** reportó **un herido**. **Cuba rompió relaciones diplomáticas** con EE.UU. y hoy **martes** se reúne de emergencia el **Consejo de Seguridad de la ONU**.",
+   "fuente": "elDiario.es; Ámbito"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "PAÍS",
+   "titular": "México pide parar los ataques",
+   "texto": "En una **declaración conjunta** que difundió la **SRE**, **México, Brasil y Canadá** pidieron evitar **nuevas acciones militares** en **Cuba** y darle chance a la diplomacia. Se ofrecieron a **facilitar el diálogo**, con respaldo de la **ONU** si se ve útil.",
+   "fuente": "Infobae; Tribuna"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "LA FERIA",
+   "titular": "El peso se arrimó a 20",
+   "texto": "Con el ruido de Cuba, el peso cerró el **lunes 28** en **19.90 por dólar**, según **Banxico**: perdió **0.29%** (**5.76 centavos**) contra el cierre anterior de **19.8424**.",
+   "fuente": "El Financiero; Heraldo Binario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MONTERREY",
+   "titular": "Viva canceló vuelos desde Monterrey",
+   "texto": "**Viva Aerobus** canceló **16 vuelos** del **28 al 30 de diciembre** entre **Cancún, Monterrey, Mérida** y el **AIFA** con **La Habana** y **Camagüey**, incluido el **Monterrey–La Habana** del **29**. Si te tocó, puedes pedir **reembolso** por sus canales oficiales.",
+   "fuente": "Diario de Yucatán; El Diario"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "China le arma ley a la IA",
+   "texto": "El **28 de diciembre** entró en **primera lectura** ante el **Comité Permanente de la Asamblea Popular Nacional** el proyecto de **ley integral de IA** de China: **6 capítulos** y **81 artículos**, con supervisión según el **nivel de riesgo**. Ojo: **todavía no es ley**.",
+   "fuente": "Dataconomy; Diario TI"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Esto está pesado, raza. Lo de Cuba ya se sintió aquí en la casa: en el peso y en los vuelos que salen de Monterrey. Hoy se reúne la ONU, así que a wachar qué sale, sin cuentos."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Soprex!",
+   "fuentes": "elDiario.es, Ámbito, Infobae, Tribuna, El Financiero, Heraldo Binario, Diario de Yucatán, El Diario, Dataconomy, Diario TI"
+  }
+ ]
+}

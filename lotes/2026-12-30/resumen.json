@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Miércoles 30 de diciembre",
+   "titulares": [
+    "La ONU se juntó por Cuba",
+    "Le volaron código a Google",
+    "Renunció la contralora de NL",
+    "Hoy, la última mañanera del año",
+    "Hackearon webs de la Asamblea francesa"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "La ONU se juntó por Cuba... y sin acuerdo",
+   "texto": "El **martes 29** sesionó de emergencia el **Consejo de Seguridad** por el ataque de EE.UU. a **Cuba**, a petición de **Rusia y China**. Terminó **sin resolución**. **Guterres** condenó los ataques como violación del **derecho internacional** y pidió no más acciones militares.",
+   "fuente": "Infobae; Noticias Argentinas; Noticias ONU"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "TECNOLOGÍA",
+   "titular": "Le volaron código a Google",
+   "texto": "**Alphabet** le avisó a la **SEC** que el **24 y 25 de diciembre** un hacker se metió a un entorno de pruebas en la nube, por una falla con la **credencial de un empleado**, y copió código de **Gemini 4 Hydrogen** y **Gemini 4 Carbon**. Dice que **no hay señales** de acceso a datos de usuarios.",
+   "fuente": "Alphabet, reporte 8-K ante la SEC; Comercio TV"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "NUEVO LEÓN",
+   "titular": "Renunció la contralora de NL",
+   "texto": "**María Teresa Herrera Tello** deja la **Contraloría y Transparencia Gubernamental** de Nuevo León a partir del **1 de enero de 2027**; dijo que por **motivos de salud**. Avisó que seguirá el jale **alguien de su equipo**, pero no dijo quién.",
+   "fuente": "Infobae; La Razón"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "PAÍS",
+   "titular": "Hoy, la última mañanera del año",
+   "texto": "**Sheinbaum** anunció que la mañanera de **hoy miércoles 30** es la última de 2026. No habrá el **31** ni el **1 de enero**, y regresan el **lunes 4 de enero de 2027**. Lo decidieron consultando a los **periodistas** que van diario.",
+   "fuente": "SDP Noticias; Lo de Hoy"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "MUNDO",
+   "titular": "Hackearon webs de la Asamblea francesa",
+   "texto": "En la noche del **29 al 30 de diciembre** tumbaron las páginas de la **Asamblea Nacional de Francia** y la de sus **elecciones legislativas**, que amanecieron en mantenimiento. Por ahora **no hay confirmación** de robo de datos.",
+   "fuente": "EFE vía Infobae; El Español"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:esceptico",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: la ONU se juntó de emergencia y salió sin acuerdo. A wachar cómo sigue lo de Cuba, que ya se sintió aquí en los vuelos. Y ponte trucha con tus contraseñas, que ni a Google lo perdonaron."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Yasta!",
+   "fuentes": "Infobae, Noticias Argentinas, Noticias ONU, Alphabet (8-K ante la SEC), Comercio TV, La Razón, SDP Noticias, Lo de Hoy, EFE, El Español"
+  }
+ ]
+}

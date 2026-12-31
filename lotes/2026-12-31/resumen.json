@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "barda",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡KE PEX, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Jueves 31 de diciembre",
+   "titulares": [
+    "Urgencias gratis desde mañana",
+    "El dólar se trepó a 20",
+    "Hoy el metro cierra a las 11",
+    "Ucrania, a oscuras antes de la tregua",
+    "ASUS: ya jubila tu laptop vieja"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "PAÍS",
+   "titular": "Urgencias gratis desde mañana",
+   "texto": "Desde el **1 de enero**, en unos **1,000 hospitales** del **IMSS, ISSSTE e IMSS-Bienestar** de **24 de los 32 estados**, te atienden la urgencia gratis aunque no estés afiliado. Ojo, raza: **Nuevo León no entra** en esta primera etapa.",
+   "fuente": "EFE vía Infobae; Expansión; López-Dóriga Digital"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El dólar se trepó a 20",
+   "texto": "El **miércoles 30** el peso cerró en **20.0310 por dólar**, según **Banxico**. O sea, el dólar ya anda arriba de los **20 pesos** justo antes de cerrar el año. Si traes pagos en dólares, ponte trucha.",
+   "fuente": "Banxico vía El Mañana; Revista Flow"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "MONTERREY",
+   "titular": "Hoy el metro cierra a las 11",
+   "texto": "Este **jueves 31**, **Metro y Transmetro** cierran a las **11:00 de la noche**, y mañana **1 de enero** arrancan hasta las **7:00 de la mañana**. Lo normal es de **5:00 a 00:30**. Planea tu raite de regreso.",
+   "fuente": "Posta; Info7"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "MUNDO",
+   "titular": "Ucrania, a oscuras antes de la tregua",
+   "texto": "**Zelenski** dijo que Rusia lanzó unos **55 misiles** y casi **350 drones** contra la luz, la calefacción y el agua: más de **420 mil hogares** sin luz. Luego arrancó una **tregua de 48 horas** por Año Nuevo y canjearon **350 prisioneros** por bando.",
+   "fuente": "Al Jazeera (AP y Reuters); The Defense Post; LaPresse"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "TECNOLOGÍA",
+   "titular": "ASUS: ya jubila tu laptop vieja",
+   "texto": "**ASUS** recomienda dejar de usar **239 modelos** viejos de laptop (Zenbook UX305, varias X555 y X556, ROG GX700…) por una falla en el driver del touchpad, calificada **7.3 de 10**. Ya no les darán soporte, así que **no habrá parche**.",
+   "fuente": "Notebookcheck; ShiftDelete; PC Games Hardware"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:explicando",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: desde mañana, en 24 estados ya no te pueden rebotar de urgencias por no estar afiliado. Nuevo León todavía no entra, así que a wachar cuándo nos toca. Y hoy no se me queden sin metro: cierra a las 11."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Sobres!",
+   "fuentes": "EFE, Infobae, Expansión, López-Dóriga Digital, Banxico, El Mañana, Revista Flow, Posta, Info7, Al Jazeera, The Defense Post, LaPresse, Notebookcheck, ShiftDelete, PC Games Hardware"
+  }
+ ]
+}

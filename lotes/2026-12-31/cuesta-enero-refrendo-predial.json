@@ -1,0 +1,13 @@
+{
+ "post": "cuesta-enero-refrendo-predial",
+ "seccion": "economia",
+ "estilo": "barda",
+ "slides": [
+  {"tipo": "portada", "tag": "LA FERIA", "titulo": "Refrendo y predial con *descuento*", "personaje": "picos:explicando"},
+  {"tipo": "dato", "tag": "REFRENDO 2027", "cifra": "56%", "texto": "de descuento en el **refrendo** si tu carro es **modelo 2011 o anterior** y pagas **en línea o en el banco** durante **enero**.", "puntos": ["En las cajas del **ICV** el mismo carro tiene **51%**.", "Pagar en línea te da **hasta 10 puntos más** que en ventanilla."]},
+  {"tipo": "grafica", "tag": "SEGÚN TU MODELO", "titulo": "Lo que te bajan *en línea*", "barras": [["2011 o anterior", 56], ["2012 a 2016", 45], ["2017 en adelante", 15]], "unidad": "% de descuento en el refrendo, pagando en línea o en banco (enero 2027)", "decimales": 0, "eje_cero": true, "nota": "Motos, remolques, todoterreno y eléctricos: 15%. En cajas: 51%, 40% y 5%. Fuente: ICV vía MVS Noticias e Info7 (29 dic 2026)."},
+  {"tipo": "lista", "tag": "PREDIAL EN MONTERREY", "titulo": "Hasta *22.5%* menos", "puntos": ["**15%** si pagas la anualidad del **1 de enero al 5 de febrero**; **10%** del **6 de febrero al 5 de marzo**.", "**7.5% extra** si pagas en el portal del municipio y estabas **al corriente en 2026**.", "Los primeros **200 mil** que paguen su casa antes del **5 de marzo** se llevan un **seguro gratis**: hasta **$100 mil** por siniestros y **$25 mil** por robo con violencia, con denuncia."]},
+  {"tipo": "personaje", "quien": "picos:explicando", "tag": "EL PICOS DICE", "texto": "La cuesta de enero no perdona, raza. Si traes la troca vieja, el descuento sí se siente; si es nueva, apenas te hace cosquillas. Paga en línea, que en ventanilla te dan menos."},
+  {"tipo": "cierre", "titulo": "¿Ustedes qué *opinan*?", "texto": "¿Ya pagaron o se esperan a la quincena? ¿Y usted qué opina, mi raza?", "fuentes": "ICV vía MVS Noticias e Info7 (29 dic 2026); Tesorería de Monterrey vía Quadratín NL, Enfoque Monterrey y Vocero del Norte (29 dic 2026)."}
+ ]
+}

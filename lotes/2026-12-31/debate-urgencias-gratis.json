@@ -1,0 +1,86 @@
+{
+ "post": "debate-urgencias-gratis",
+ "seccion": "debate",
+ "estilo": "atardecer",
+ "slides": [
+  {
+   "tipo": "portada",
+   "tag": "DEBATE",
+   "titulo": "¿Urgencias gratis *pa' todos*?",
+   "personaje": "picos:pensativo"
+  },
+  {
+   "tipo": "dato",
+   "tag": "DESDE EL 1 DE ENERO",
+   "cifra": "24",
+   "texto": "**estados** arrancan con urgencias **gratis** en hospitales del **IMSS, ISSSTE e IMSS-Bienestar**, aunque no estés afiliado a ninguno.",
+   "puntos": [
+    "Es la primera etapa del **Servicio Universal de Salud**, con una red de **casi 1,000 hospitales**.",
+    "Lo anunció **Eduardo Clark**, subsecretario de Salud, en la mañanera del **30 de diciembre**."
+   ]
+  },
+  {
+   "tipo": "mapa",
+   "tag": "¿Y NUEVO LEÓN?",
+   "titulo": "Los 24 que *entran* ya",
+   "estados": [
+    "bcn",
+    "bcs",
+    "cam",
+    "chp",
+    "cmx",
+    "col",
+    "mex",
+    "gro",
+    "hid",
+    "mic",
+    "mor",
+    "nay",
+    "oax",
+    "pue",
+    "roo",
+    "slp",
+    "sin",
+    "son",
+    "tab",
+    "tam",
+    "tla",
+    "ver",
+    "yuc",
+    "zac"
+   ],
+   "leyenda": "Primera etapa (donde opera IMSS-Bienestar)",
+   "texto": "Ojo, raza: **Nuevo León no está** en la lista de esta primera etapa."
+  },
+  {
+   "tipo": "versus",
+   "tag": "DEBATE",
+   "titulo": "Así se pone *la cosa*",
+   "lado_a": "SÍ, PA' TODOS",
+   "lado_b": "NEL, ASÍ NO",
+   "a_favor": [
+    "Una urgencia no espera: nadie debería quedarse sin atención por no traer papeles.",
+    "Esos hospitales ya se pagan con impuestos de todos.",
+    "Le tira esquina al que chambea por su cuenta y no tiene seguro."
+   ],
+   "en_contra": [
+    "Si las salas ya andan llenas, con más gente se van a saturar más.",
+    "Trabajadores de la salud reclaman que llega sin más personal ni presupuesto.",
+    "El que cotiza al IMSS siente que paga por algo que ahora va a compartir."
+   ]
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Se armó, raza. Unos dicen que por fin nadie se queda sin atención en una emergencia; otros, que sin más doctores ni camas nomás se van a llenar más las salas. Yo nomás pongo la mesa: ustedes deciden."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "VOTEN EN COMENTARIOS",
+   "titulo": "¿Ustedes de qué *lado* están?",
+   "texto": "¿Urgencias gratis pa' todos, afiliado o no? Comenten SÍ o NO y díganme por qué.",
+   "fuentes": "Animal Político vía Yahoo Noticias (30 dic 2026); N+ (30 dic 2026); Proceso (15 dic 2026)."
+  }
+ ]
+}

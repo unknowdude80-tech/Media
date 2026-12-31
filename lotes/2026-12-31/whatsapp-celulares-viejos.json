@@ -1,0 +1,13 @@
+{
+ "post": "whatsapp-celulares-viejos",
+ "seccion": "tecnologia",
+ "estilo": "atardecer",
+ "slides": [
+  {"tipo": "portada", "tag": "TU CELULAR", "titulo": "¿Tu cel se queda *sin WhatsApp*?", "personaje": "picos:sorprendido"},
+  {"tipo": "lista", "tag": "LO QUE PIDE", "titulo": "La versión que *ocupas*", "puntos": ["**Android 6.0** o más nuevo.", "**iOS 15.5** o más nuevo en iPhone (WhatsApp lo pide desde el **30 de noviembre de 2026**).", "Si tu cel no llega a eso, en **2027** se queda fuera."]},
+  {"tipo": "lista", "tag": "LOS QUE SALEN EN LA LISTA", "titulo": "Los cels *más veteranos*", "puntos": ["**Samsung:** Galaxy S3, S4 Mini y Note 2.", "**Motorola:** Moto G y Moto E de primera generación.", "**LG:** Optimus G y Nexus 4. **Sony:** Xperia Z y Xperia SP.", "**Apple:** iPhone 5s, iPhone 6 y 6 Plus, y más viejos."]},
+  {"tipo": "lista", "tag": "PONTE TRUCHA", "titulo": "Lo que tienes que *wachar*", "puntos": ["La lista **no es oficial** de WhatsApp: lo que manda es la **versión del sistema** de tu cel.", "Checa la tuya: en Android, **Ajustes > Acerca del teléfono**; en iPhone, **Configuración > General > Información**.", "Si se puede actualizar, actualiza. Si no, **respalda tus chats** antes de cambiar de cel."]},
+  {"tipo": "personaje", "quien": "picos:riendose", "tag": "EL PICOS DICE", "texto": "Mi jefa todavía trae su Galaxy S3 y dice que ese cel no se muere ni con el calorón. Pos ya le tocó jubilarlo. Antes de cambiarlo, respalden los chats, que ahí están las fotos de los nietos."},
+  {"tipo": "cierre", "titulo": "¿Ustedes qué *opinan*?", "texto": "¿Su cel ya está en la lista? ¿Cuántos años trae el suyo? ¿Y usted qué opina, mi raza?", "fuentes": "El Universal (29 dic 2026); Mediotiempo (29 dic 2026); La Capital (28 dic 2026), con base en el Centro de Ayuda de WhatsApp."}
+ ]
+}

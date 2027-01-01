@@ -1,0 +1,73 @@
+{
+ "post": "resumen",
+ "seccion": "resumen",
+ "estilo": "noche",
+ "slides": [
+  {
+   "tipo": "resumen",
+   "titulo": "¡QUÉ ROLLO, RAZA!",
+   "personaje": "picos:principal",
+   "fecha": "Viernes 1 de enero",
+   "titulares": [
+    "Trump le sube a Canadá: 35%",
+    "El peso cerró el año arriba de 20",
+    "Cae \"El Circo\" en Mazatlán",
+    "EE.UU. le cierra los chips a China",
+    "Anthropic dice que frenó un hackeo"
+   ]
+  },
+  {
+   "tipo": "nota",
+   "numero": 1,
+   "tag": "MUNDO",
+   "titular": "Trump le sube el arancel a Canadá",
+   "texto": "El **jueves 31**, **Trump** sacó una proclamación que sube de **25% a 35%** el arancel a **autos y autopartes de Canadá**. Lo que cumpla el **T-MEC** paga nomás por lo que no es hecho en EE.UU. **Mark Carney** calificó las medidas de \"totalmente injustificadas\".",
+   "fuente": "EFE vía Infobae; Bloomberg vía El Financiero"
+  },
+  {
+   "tipo": "nota",
+   "numero": 2,
+   "tag": "LA FERIA",
+   "titular": "El peso cerró el año arriba de 20",
+   "texto": "El último día de **2026** el peso cerró en **20.0453 por dólar**, según **Banxico**. Al cierre de **2025** andaba en **18.0080**. Si traes pagos o compras en dólares, ponte trucha en esta cuesta de enero.",
+   "fuente": "Banxico vía El Informador (EFE); Proyecto Puente"
+  },
+  {
+   "tipo": "nota",
+   "numero": 3,
+   "tag": "PAÍS",
+   "titular": "Cae \"El Circo\" en Mazatlán",
+   "texto": "La **Marina**, con la **SSPC** y la **FGR**, detuvo en **Mazatlán** a **Pedro Arturo \"N\"**, alias **\"El Circo\"**, señalado como **presunto jefe operativo regional de Los Chapitos**. Le aseguraron armas y presuntos narcóticos, y quedó a disposición de la **FGR**.",
+   "fuente": "Proceso; La Silla Rota"
+  },
+  {
+   "tipo": "nota",
+   "numero": 4,
+   "tag": "TECNOLOGÍA",
+   "titular": "EE.UU. le cierra los chips a China",
+   "texto": "La **Ley de Modernización de los Controles de Exportación** entra en vigor **sin la firma de Trump**: obliga a **negar licencias** pa' vender a **China** los **chips de IA más avanzados**. Trump no la firmó, pero tampoco la vetó.",
+   "fuente": "Infobae; El Tiempo Latino"
+  },
+  {
+   "tipo": "nota",
+   "numero": 5,
+   "tag": "IA",
+   "titular": "Anthropic dice que frenó un hackeo",
+   "texto": "**Dario Amodei**, jefe de **Anthropic** (la empresa de Claude), dijo en **X** que evitaron que los ataques de esta semana comprometieran sus sistemas. Fue días después de que **Google** revelara que le copiaron código de **dos modelos Gemini**.",
+   "fuente": "EFE vía Infobae; Euronews"
+  },
+  {
+   "tipo": "personaje",
+   "quien": "picos:pensativo",
+   "tag": "EL PICOS DICE",
+   "texto": "Ira nomás, raza: arrancamos el año con Trump subiéndole los aranceles a Canadá y el dólar arriba de 20. Cuando los de traje se ponen a jalar la cuerda, la feria del que chambea es la que se siente. Ponte trucha con tus gastos este enero."
+  },
+  {
+   "tipo": "cierre",
+   "tag": "LES TOCA",
+   "titulo": "¿Y usted qué opina, *mi raza*?",
+   "texto": "¿Cuál les movió más? Échenme el número en los comentarios. ¡Yasta!",
+   "fuentes": "EFE, Infobae, Bloomberg, El Financiero, Banxico, El Informador, Proyecto Puente, Proceso, La Silla Rota, El Tiempo Latino, Euronews"
+  }
+ ]
+}
